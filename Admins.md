@@ -34,6 +34,7 @@ In order to be considered an Admin by `IsAdmin` then an admin needs to have at l
 
 ***
 
-Level
+## Level
+
 
 
