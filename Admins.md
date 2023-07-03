@@ -1,8 +1,8 @@
-Admins have a set of Powers that they are granted and a Level
+Players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
 
 ## Powers
 
-In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column
+In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column.
 | Power  | Letter Code | Considered As Admin |
 | ------------- | ------------- | ------------- |
 | Slot Reservation  | a  | No  |
