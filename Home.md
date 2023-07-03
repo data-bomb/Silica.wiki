@@ -22,7 +22,7 @@ It's also possible to add a new admin offline by modifying the `Silica\UserData\
   {
     "Name": "Toasted",
     "SteamId": 76561197123456789,
-    "Powers": 67108864,
+    "Powers": 1284,
     "Level": 150,
     "CreatedOn": 1688371400,
     "LastModifiedOn": 1688371400
