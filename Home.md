@@ -1,7 +1,7 @@
 ![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
 
-## Adding Admins
-
+# Adding Admins
+## Adding In-Game
 Once the Admin Mod is running, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
 `!addadmin <playerName> <Powers> <Level>`
 
@@ -14,7 +14,25 @@ Once the Admin Mod is running, admins can be added via the game's in-game chat. 
 For example, to add `Toasted` as an admin with permission to kick, restart the round, and manage the commanders (demote/commander restrictions/etc), with a moderate level:
 `!addadmin ted cik 80`
 
-## Admin Mod Architecture
+## Adding Offline
+
+It's also possible to add a new admin offline by modifying the `Silica\UserData\admins.json` file. Please do not update the `admins.json` file while the host server is running because the Admin Mod does not keep track if there were any modifications made before it overwrites the file. Admin entires will look like:
+```json
+[
+  {
+    "Name": "Toasted",
+    "SteamId": 76561197972375053,
+    "Powers": 67108864,
+    "Level": 150,
+    "CreatedOn": 1688371400,
+    "LastModifiedOn": 1688371400
+  }
+]```
+
+After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
+
+
+# Admin Mod Architecture
 
 ```mermaid
 graph LR;
