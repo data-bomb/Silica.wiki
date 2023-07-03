@@ -11,6 +11,9 @@ Once the Admin Mod is running, admins can be added via the game's in-game chat. 
 
 `<Level>` is a number between 0-255 the represents the heirarchy of the admin on the server and affects who they can target. See [Levels](https://github.com/data-bomb/Silica_ListenServer/wiki/Admins#level) for more information.
 
+For example, to add `Toasted` as an admin with permission to kick, restart the round, and manage the commanders (demote/commander restrictions/etc), with a moderate level:
+`!addadmin ted cik 80`
+
 ## Admin Mod Architecture
 
 ```mermaid
