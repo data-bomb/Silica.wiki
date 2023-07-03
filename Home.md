@@ -23,12 +23,15 @@ It's also possible to add a new admin offline by modifying the `Silica\UserData\
     "Name": "Toasted",
     "SteamId": 76561197123456789,
     "Powers": 1284,
-    "Level": 150,
+    "Level": 80,
     "CreatedOn": 1688371400,
     "LastModifiedOn": 1688371400
   }
 ]
 ```
+The `Powers` field is a collection of all of the individual Powers logically ORd together. The `Kick` power is represented by 2^2, restarting the round is the `End` power and represented by 2^10, and the `Commander` power controls demotion/commander restriction permissions and is represented by 2^8. Each of these Powers represents a single bit and they can be added together: 4 + 1024 + 256 = 1284 to get the value that needs to go into the `Powers` field.
+
+The `CreatedOn` and `LastModifiedOn` fields are Unix timestamps. Websites like https://www.epochconverter.com/ are a good resource to gather this information on a Windows PC.
 
 After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
 
