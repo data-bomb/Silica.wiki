@@ -9,6 +9,7 @@ graph LR;
     A[!kick Mod]-->B[Admin Extension];
     C[!ban Mod]-->B[Admin Extension];
     D[!mute Mod]-->B[Admin Extension];
+    G[Other Mods]-->B[Admin Extension]
     B[Admin Extension]-->E[Admin Mod];
     E-- Extension Methods --> F[Silica Player Class]
 ```
