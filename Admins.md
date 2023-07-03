@@ -1,6 +1,6 @@
 Admins have a set of Powers that they are granted and a Level
 
-Powers
+## Powers
 
 | Admin Power  | Letter Code | Considered As Admin |
 | ------------- | ------------- | ------------- |
