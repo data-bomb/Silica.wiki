@@ -10,4 +10,5 @@ graph LR;
     C[!ban Mod]-->B[Admin Extension];
     D[!mute Mod]-->B[Admin Extension];
     B[Admin Extension]-->E[Admin Mod];
+    E-->B;
 ```
