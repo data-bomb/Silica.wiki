@@ -2,7 +2,7 @@
 
 
 
-Admin System
+Admin Mod Architecture
 
 ```mermaid
 graph LR;
