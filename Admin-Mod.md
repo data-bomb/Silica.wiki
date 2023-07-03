@@ -36,7 +36,7 @@ The `CreatedOn` and `LastModifiedOn` fields are Unix timestamps. Websites like h
 After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
 
 
-# Admin Mod Architecture
+# Architecture
 
 ```mermaid
 graph LR;
