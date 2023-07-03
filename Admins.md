@@ -1,3 +1,5 @@
+![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
+
 Players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
 
 ## Powers
