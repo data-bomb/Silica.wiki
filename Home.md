@@ -9,7 +9,7 @@ Once the Admin Mod is running, admins can be added via the game's in-game chat. 
 
 `<Powers>` is the set of characters for each power that you want to grant. Use the Root power to grant all powers. See [Powers](https://github.com/data-bomb/Silica_ListenServer/wiki/Admins#powers) for the mapping of powers to characters.
 
-`<Level>` is a number between 0-255 the represents the heirarchy of the admin on the server and affects who they can target. See [Levels](https://github.com/data-bomb/Silica_ListenServer/wiki/Admins#levels) for more information.
+`<Level>` is a number between 0-255 the represents the heirarchy of the admin on the server and affects who they can target. See [Levels](https://github.com/data-bomb/Silica_ListenServer/wiki/Admins#level) for more information.
 
 ## Admin Mod Architecture
 
