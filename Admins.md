@@ -36,5 +36,5 @@ In order to be considered an Admin by `IsAdmin` then an admin needs to have at l
 
 ## Level
 
-
+The Level is a value between 0 and 255. Admins can use their Powers only in situations where they are targeting someone at the same Level as themselves or a lower Level. Non-Admins are considered as having a Level of 0, so any Admin Power could be used on a non-admin player.
 
