@@ -29,7 +29,7 @@ It's also possible to add a new admin offline by modifying the `Silica\UserData\
   }
 ]
 ```
-The `Powers` field is a collection of all of the individual Powers logically ORd together. The `Kick` power is represented by 2^2, restarting the round is the `End` power and represented by 2^10, and the `Commander` power controls demotion/commander restriction permissions and is represented by 2^8. Each of these Powers represents a single bit and they can be added together: 4 + 1024 + 256 = 1284 to get the value that needs to go into the `Powers` field.
+The `Powers` field is a collection of all of the individual Powers logically ORd together. The `Kick` power is represented by 2^2, restarting the round is the `End` power and represented by 2^10, and the `Commander` power controls demotion/commander restriction permissions and is represented by 2^8. Each of these Powers represents a single bit and they can be added together: 4 + 1024 + 256 = 1284 to get the value that needs to go into the `Powers` field. The Root power, which includes all other powers, is represented by a value of 67108864.
 
 The `CreatedOn` and `LastModifiedOn` fields are Unix timestamps. Websites like https://www.epochconverter.com/ are a good resource to gather this information on a Windows PC.
 
