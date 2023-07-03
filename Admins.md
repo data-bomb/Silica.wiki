@@ -2,7 +2,8 @@ Admins have a set of Powers that they are granted and a Level
 
 ## Powers
 
-| Admin Power  | Letter Code | Considered As Admin |
+In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column
+| Power  | Letter Code | Considered As Admin |
 | ------------- | ------------- | ------------- |
 | Slot Reservation  | a  | No  |
 | Create Votes | b  | No   |
