@@ -2,7 +2,7 @@
 
 # Adding Admins
 ## In-Game
-Once the Admin Mod is running, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
+In-game is the preferred method of adding admins. Once the host is up and running and the Admin Mod is loaded, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
 `!addadmin <playerName> <Powers> <Level>`
 
 `<playerName>` is a unique part of the players name but it does not need to be the full name. For example, if there were 3 clients connected (Toaster, Toastee, Toasted) and we wanted to make sure Toasted was an admin then you could start with `!addadmin ted` or `!addadmin Toasted`.
