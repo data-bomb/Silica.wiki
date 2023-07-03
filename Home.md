@@ -27,7 +27,8 @@ It's also possible to add a new admin offline by modifying the `Silica\UserData\
     "CreatedOn": 1688371400,
     "LastModifiedOn": 1688371400
   }
-]```
+]
+```
 
 After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
 
