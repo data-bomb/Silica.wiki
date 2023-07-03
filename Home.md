@@ -5,9 +5,9 @@
 Admin System
 
 ```mermaid
-graph TD;
-    !kick Mod-->Admin Extension;
-    !ban Mod-->Admin Extension;
-    !mute Mod-->Admin Extension;
-    Admin Extension-->Admin Mod;
+graph LR;
+    A[!kick Mod]-->B[Admin Extension];
+    C[!ban Mod]-->B[Admin Extension];
+    D[!mute Mod]-->B[Admin Extension];
+    B[Admin Extension]-->E[Admin Mod];
 ```
