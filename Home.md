@@ -1,8 +1,14 @@
 ![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
 
+## Adding Admins
 
+Once the Admin Mod is running, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
+`!addadmin <playerName> <Powers> <Level>`
+`<playerName>` is a unique part of the players name but it does not need to be the full name. For example, if there were 3 clients connected (Toaster, Toastee, Toasted) and we wanted to make sure Toasted was an admin then you could start with `!addadmin ted` or `!addadmin Toasted`.
+`<Powers>` is the set of characters for each power that you want to grant. Use the Root power to grant all powers.
+`<Level>` is a number between 0-255 the represents the heirarchy of the admin on the server and affects who they can target.
 
-Admin Mod Architecture
+## Admin Mod Architecture
 
 ```mermaid
 graph LR;
