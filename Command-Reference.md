@@ -4,7 +4,7 @@
 |---------:|-----------|------|
 | Admin Mod | Host-only | `!addadmin <player> <powers> <level>` |
 | Auto Teams Mode Select | Admin Map | `!nextmode <HvH, HvA, HvHvA>` |
-| Surrender Command | Play as Commander | `!surrender` |
+| Surrender | Play as Commander | `!surrender` |
 | Basic Banlist | Admin Ban | `!ban <player>` |
 | Commander Management | Admin Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
 | AFK Manager | Admin Kick | `!kick <player>` |
