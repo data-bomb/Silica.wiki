@@ -1,11 +1,10 @@
 ![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
 
-## Admin Commands
-* !kick  < player >
-* !ban  < player >
-* !demote  [ team ]
-* !commanderban  < player >
-* !nextmode  < versusMode >
-
-## Player Commands
-* !surrender
+| Mod Name | Power | Command |
+|---------:|-----------|------|
+| Admin Mod | Host-only | `!addadmin` |
+| Auto Teams Mode Select | Admin Map | `!nextmode <HvH, HvA, HvHvA>` |
+| Surrender Command | Play as Commander | `!surrender` |
+| Basic Banlist | Admin Ban | `!ban <player>` |
+| Commander Management | Admin Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
+| AFK Manager | Admin Kick | `!kick <player>` |
