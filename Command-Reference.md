@@ -8,3 +8,4 @@
 | Basic Banlist | Admins with Ban | `!ban <player>` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
 | AFK Manager | Admins with Kick | `!kick <player>` |
+| EndRound | Admins with End | `!endround` |
