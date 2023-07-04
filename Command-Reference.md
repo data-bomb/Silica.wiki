@@ -2,7 +2,7 @@
 
 | Mod Name | Power | Command |
 |---------:|-----------|------|
-| Admin Mod | Host-only | `!addadmin <player> <power characters> <level>` |
+| Admin Mod | Host-only | `!addadmin <player> <powers> <level>` |
 | Auto Teams Mode Select | Admin Map | `!nextmode <HvH, HvA, HvHvA>` |
 | Surrender Command | Play as Commander | `!surrender` |
 | Basic Banlist | Admin Ban | `!ban <player>` |
