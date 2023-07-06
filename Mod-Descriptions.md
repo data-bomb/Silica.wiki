@@ -86,3 +86,10 @@ Configurable options for hosts to adjust percentages of friendly fire. The Unit 
 - Install: Copy the `Si_FriendlyFireLimits.dll` into your `Silica\Mods` directory
 - Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
 - Valid configuration options are decimal values between 0.0 and 1.0
+
+### Announcements (Si_Announcements)
+Automatically sends out pre-defined announcement text in the server chat at regular intervals.
+- Install: Copy the `Si_Announcements.dll` into your `Silica\Mods` directory
+- Store the server's announcements in a file called `announcements.txt` in your `Silica\UserData` directory with one line per announcement
+- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `Announcements_SecondsBetweenMessages` (default: 420)
+- Valid configuration options are integer values greater than 0
