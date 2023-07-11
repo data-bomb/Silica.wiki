@@ -26,6 +26,11 @@ Allows each team's commander to use a `!surrender` command to give up early
 - Install: Copy the `Si_SurrenderCommand.dll` into your `Silica\Mods` directory
 - Testing Status: Confirmed working
 
+### Chat Silence (Si_ChatSilence)
+Allows admins with Mute power to be able to !silence and !unsilence
+- Install: Copy the `Si_ChatSilence.dll` into your `Silica\Mods` directory
+- Testing Status: Confirmed working
+
 ### Anti-Grief (Si_AutoKickNegativeKills)
 Notifies everyone of team-kills in public chat and automatically kicks players who go below a certain kill point threshold
 - Install: Copy the `Si_AutoKickNegativeKills.dll` into your `Silica\Mods` directory
