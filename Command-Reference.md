@@ -6,6 +6,7 @@
 | Auto Teams Mode Select | Admins with Map | `!nextmode <HvH, HvA, HvHvA>` |
 | Surrender | Players who are Commander | `!surrender` |
 | Basic Banlist | Admins with Ban | `!ban <player>` |
+| Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
 | AFK Manager | Admins with Kick | `!kick <player>` |
 | EndRound | Admins with End | `!endround` |
