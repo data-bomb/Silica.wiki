@@ -8,5 +8,6 @@
 | Basic Banlist | Admins with Ban | `!ban <player>` |
 | Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
+| Commander Management | All players before the round starts | `!commander` |
 | AFK Manager | Admins with Kick | `!kick <player>` |
 | EndRound | Admins with End | `!endround` |
