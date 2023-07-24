@@ -10,5 +10,5 @@
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
 | Commander Management | All players before the round starts | `!commander` |
-| AFK Manager | Admins with Kick | `!kick <player>` |
+| AFK Manager | Admins with Kick | `!kick <player>`, `!afk` |
 | EndRound | Admins with End | `!endround` |
