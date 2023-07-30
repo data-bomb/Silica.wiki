@@ -1,3 +1,5 @@
+![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
+
 ## MelonLoader Mods for Silica Listen Server
 ### Admin Mod (Si_AdminMod)
 Allows host to use `!addadmin` command and extends admin methods to the game's Player class for use with other mods
