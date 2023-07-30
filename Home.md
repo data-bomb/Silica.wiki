@@ -16,7 +16,7 @@ For example, to add `Toasted` as an admin with permission to kick, restart the r
 
 ## Offline
 
-It's also possible to add a new admin offline by modifying the `Silica\UserData\admins.json` file. Please do not update the `admins.json` file while the host server is running because the Admin Mod does not keep track if there were any modifications made before it overwrites the file. Admin entires will look like:
+It's also possible to add a new admin offline by modifying the `Silica\UserData\admins.json` file. Please do not update the `admins.json` file while the host server is running because the Admin Mod does not keep track if there were any modifications made before it overwrites the file. Admin entries will look like:
 ```json
 [
   {
