@@ -100,3 +100,11 @@ Automatically sends out pre-defined announcement text in the server chat at regu
 - Store the server's announcements in a file called `announcements.txt` in your `Silica\UserData` directory with one line per announcement
 - Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `Announcements_SecondsBetweenMessages` (default: 420)
 - Valid configuration options are integer values greater than 0
+
+### Spawn Configs (Si_SpawnConfigs)
+Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). 
+- Limitations: Currently only structures (along with tech tier status) and units are saved. Bunker capture status, resources mined, resources currently in a Shrimp/Harvester, team resources, and locations of random structures like bunkers and balterium and biotics are not saved yet.
+- Install: Copy the `Si_SpawnConfigs.dll` into your `Silica\Mods` directory
+- `!saveconfig <name>` will generate a config entry at `Silica\UserData\SpawnConfigs\<name>.json`
+- `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
+- `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
