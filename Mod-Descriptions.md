@@ -102,9 +102,9 @@ Automatically sends out pre-defined announcement text in the server chat at regu
 - Valid configuration options are integer values greater than 0
 
 ### Spawn Configs (Si_SpawnConfigs)
-Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). 
+Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). Structures/units can be created the normal way, using console cheats, or using the `!spawn <classname>` command (where valid classnames can be found by typing `spawn` in console)
 - Limitations: Currently only structures (along with tech tier status) and units are saved. Bunker capture status, resources mined, resources currently in a Shrimp/Harvester, team resources, and locations of random structures like bunkers and balterium and biotics are not saved yet.
 - Install: Copy the `Si_SpawnConfigs.dll` into your `Silica\Mods` directory
-- `!saveconfig <name>` will generate a config entry at `Silica\UserData\SpawnConfigs\<name>.json`
+- `!saveconfig <name>` will generate a config entry of all current structures/units at `Silica\UserData\SpawnConfigs\<name>.json`
 - `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
 - `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
