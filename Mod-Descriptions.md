@@ -52,6 +52,15 @@ Only allows players to cause so much team imbalance; otherwise, this mod will de
 - Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number or also zero.
 - Testing Status: Mostly tested. Configuration options are currently untested.
 
+The default for two teams is shown in a WolframAlpha plot. The x-axis represents the total number of players in the server while the y-axis represents the maximum difference between the teams before it's deemed to be an imbalance.
+https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D
+
+The default for three teams is:
+https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+36%7D%5D
+
+As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants, the divisor would be set to the maximum player count (36) and the addend would be set to 1.
+https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F36%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D
+
 ### Basic Banlist (Si_BasicBanlist)
 Retains memory of kicked players across server instances in a Json file.
 - Install: Copy the `Si_BasicBanlist.dll` into your `Silica\Mods` directory
