@@ -59,7 +59,7 @@ The [default three-team balance plot in WolframAlpha](https://www.wolframalpha.c
 As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (36) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F36%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D).
 
 ### Basic Banlist (Si_BasicBanlist)
-Retains memory of kicked players across server instances in a Json file.
+Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
 - Install: Copy the `Si_BasicBanlist.dll` into your `Silica\Mods` directory
 - Bans are stored in the `Silica\UserData\banned_users.json` file
 - Testing Status: Mostly tested. Kick GUI functionality has not been encountered/tested at this time. Everything else tested.
