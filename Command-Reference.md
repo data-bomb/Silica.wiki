@@ -9,7 +9,7 @@
 | Basic Banlist | Admins with Unban | `!unban <exactname \| steamid>` |
 | Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
-| Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>` |
+| Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>`, `!cban <player>`, `!removecommanderban <player>`, `!uncban <player>` |
 | Commander Management | All players before the round starts | `!commander` |
 | AFK Manager | Admins with Kick | `!kick <player>`, `!afk` |
 | EndRound | Admins with End | `!endround` |
