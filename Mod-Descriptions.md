@@ -5,6 +5,7 @@
 Allows host to use `!addadmin` command and extends admin methods to the game's Player class for use with other mods
 - Prerequisites: Ensure the Admin Extension is installed
 - Install: Copy the `Si_AdminMod.dll` into your `Silica\Mods` directory
+- Generates a config entry in your 'Silica\UserData\MelonPreferences.cfg' file for 'Admin_AllowTeamChatCommands'
 - Admins are stored in the `Silica\UserData\admins.json` file
 - Testing Status: Mostly tested
 
