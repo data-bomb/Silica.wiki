@@ -98,8 +98,9 @@ Allows `!endround` and `!endgame` admin commands to force the current round to e
 ### Friendly Fire Limits (Si_FriendlyFireLimits)
 Configurable options for hosts to adjust percentages of friendly fire. The Unit to Unit multiplier controls how much damage a unit (e.g., creature, soldier, vehicle) does to a friendly unit. The Structure Non-Explosion multiplier controls how much damage is done by any damage type other than explosion to friendly structures. The Structure Explosion multiplier controls how much damage is done by just explosions to friendly structures.
 - Install: Copy the `Si_FriendlyFireLimits.dll` into your `Silica\Mods` directory
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
+- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.8), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
 - Valid configuration options are decimal values between 0.0 and 1.0
+- There is also a separate config option for `FriendlyFire_Passthrough_Harvester_Damage` which accepts either true or false
 
 ### Announcements (Si_Announcements)
 Automatically sends out pre-defined announcement text in the server chat at regular intervals.
