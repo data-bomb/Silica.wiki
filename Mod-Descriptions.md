@@ -71,6 +71,22 @@ Randomly selects a team's commander from the pool of qualified applicants when t
 - Bans are stored in the `Silica\UserData\commander_bans.json` file
 - Testing Status: Commanders need to push T to re-select Commamder but their spot is being reserved by the server. Additional troubleshooting needed to make it a seemless promotion to commander.
 
+### Default Spawn Units (Si_DefaultUnits)
+Allows hosts to change the default spawn units based on the team's current tech tier level.
+- Install: Copy the `Si_DefaultUnits.dll` into your `Silica\Mods` directory
+- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file with the following defaults:
+-- DefaultSpawn_Human_TechTier_0: "Soldier_Scout"
+-- DefaultSpawn_Human_TechTier_I: "Soldier_Rifleman"
+-- DefaultSpawn_Human_TechTier_II: "Soldier_Marksman"
+-- DefaultSpawn_Human_TechTier_III: "Soldier_Marksman"
+-- DefaultSpawn_Human_TechTier_IV: "Soldier_Commando"
+-- DefaultSpawn_Alien_TechTier_0: "Crab"
+-- DefaultSpawn_Alien_TechTier_I: "Crab_Horned"
+-- DefaultSpawn_Alien_TechTier_II: "Wasp"
+-- DefaultSpawn_Alien_TechTier_III: "Wasp"
+-- DefaultSpawn_Alien_TechTier_IV: "Wasp"
+- Testing Status: Confirmed working
+
 ### AFK Manager (Si_AFKManager)
 Allows `!afk <player>` and `!kick <player>` admin commands to soft-disconnect clients who are then free to rejoin within the server session.
 - Install: Copy the `Si_AFKManager.dll` into your `Silica\Mods` directory
