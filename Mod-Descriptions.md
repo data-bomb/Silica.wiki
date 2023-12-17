@@ -49,8 +49,8 @@ Just like the Alien team losing their last Nest, when a Human team loses their l
 ### Basic Team Balance (Si_BasicTeamBalance)
 Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
 - Install: Copy the `Si_BasicTeamBalance.dll` into your `Silica\Mods` directory
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `TeamBalance_TwoTeam_Divisor` (default: 8.0), `TeamBalance_TwoTeam_Addend` (default: 1.0), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), and `TeamBalance_ThreeTeam_Addend` (default: 0.0). 
-- Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero.
+- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `TeamBalance_TwoTeam_Divisor` (default: 8.0), `TeamBalance_TwoTeam_Addend` (default: 1.0), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), `TeamBalance_ThreeTeam_Addend` (default: 0.0), `TeamBalance_Prevent_EarlySwitching` (default: false), and `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 360). 
+- Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero. Valid configuration options are true/false for Prevent_EarlySwitching. Valid configuration options are any positive whole number (e.g., 300) for Prevent_EarlySwitching_For_Seconds.
 - Testing Status: Mostly tested. Configuration options are currently untested.
 
 The [default two-team balance plot in WolframAlpha](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D). The x-axis represents the total number of players in the server while the y-axis represents the maximum difference between the teams before it's deemed to be an imbalance.
@@ -58,6 +58,8 @@ The [default two-team balance plot in WolframAlpha](https://www.wolframalpha.com
 The [default three-team balance plot in WolframAlpha](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+36%7D%5D).
 
 As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (36) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F36%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D).
+
+When the Prevent_EarlySwitching is enabled (set to true) then it will prevent switches to another team for the first seconds (the number of seconds defined by Prevent_EarlySwitching_ForSeconds).
 
 ### Basic Banlist (Si_BasicBanlist)
 Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
