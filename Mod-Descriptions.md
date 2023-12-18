@@ -134,3 +134,7 @@ Allows admins to create elaborate scenarios or simply save and restart a match a
 - `!saveconfig <name>` will generate a config entry of all current structures/units at `Silica\UserData\SpawnConfigs\<name>.json`
 - `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
 - `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
+
+### Eject Player (Si_Eject)
+Allows admins to target a player and eject that player from the vehicle they're driving using the `!eject <player>` command
+- Install: Copy the `Si_Eject.dll` into your `Silica\Mods` directory
