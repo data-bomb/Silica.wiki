@@ -13,3 +13,4 @@
 | Commander Management | All players before the round starts | `!commander` |
 | AFK Manager | Admins with Kick | `!kick <player>`, `!afk` |
 | EndRound | Admins with End | `!endround` |
+| Eject | Admins with Eject | `!eject <player>` |
