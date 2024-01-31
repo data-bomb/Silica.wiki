@@ -40,10 +40,9 @@ After making any direct modifications to a .json file, it's usually a good idea 
 
 ```mermaid
 graph LR;
-    A[!kick Mod]-->B[Admin Extension];
-    C[!ban Mod]-->B[Admin Extension];
-    D[!mute Mod]-->B[Admin Extension];
-    G[Other Mods]-->B[Admin Extension]
-    B[Admin Extension]-->E[Admin Mod];
-    E-- Extension Methods --> F[Silica Player Class]
+    A[!kick Mod]-->B[Admin Mod];
+    C[!ban Mod]-->B[Admin Mod];
+    D[!mute Mod]-->B[Admin Mod];
+    G[Other Mods]-->B[Admin Mod]
+    B[Admin Mod]-->F[Silica Player Class]
 ```
