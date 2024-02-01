@@ -10,8 +10,9 @@
 | Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>`, `!cban <player>`, `!removecommanderban <player>`, `!uncban <player>` |
 | Commander Management | All players before the round starts | `!commander` |
-| EndRound | Admins with End | `!endround` |
+| EndRound | Admins with End | `!endround`, `!endgame` | 
 | Eject | Admins with Eject | `!eject <player>` |
+| Mapcycle | Admins with Map | `!map <mapname>` |
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
 | Surrender | Players who are Commander | `!surrender` |
 | Webhooks | All players | `!report <optional: issue>` |
