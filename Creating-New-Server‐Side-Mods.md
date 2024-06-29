@@ -1,4 +1,4 @@
-Creating new server-side mods for Silica servers requires establishing the editor, gathering the necessary references from Cpp2IL, and ensuring the separate build targets (NET 6.0 for Silica Listen Servers and Net Standard 2.1 for Silica Dedicated Servers) are accomodated.
+Creating new server-side mods for Silica servers requires establishing the editor, gathering the necessary references from Cpp2IL, and ensuring the separate build targets (.NET 6.0 for Silica Listen Servers and .NET Standard 2.1 for Silica Dedicated Servers) are accomodated.
 
 ***
 
