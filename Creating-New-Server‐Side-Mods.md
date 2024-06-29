@@ -47,7 +47,7 @@ MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.InputLegacyModule.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 ```
-9. Create an `include\netstandard2.1\ directory
+9. Create an `include\netstandard2.1\` directory
 10. Download the [Silica Dedicated Server](https://store.steampowered.com/app/2738040/) tool from Steam
 11. Install MelonLoader: Follow Step 2 through Step 6 of the [Dedicated Server Setup Instructions](https://github.com/data-bomb/Silica/tree/main?tab=readme-ov-file#dedicated-server-setup-instructions)
 12. Download the [launch.bat](https://raw.githubusercontent.com/data-bomb/Silica/main/launch.bat) script and place it into the root of the Silica Dedicated Server directory
