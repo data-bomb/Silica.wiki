@@ -1,24 +1,28 @@
-
+Creating new server-side mods for Silica servers requires establishing the editor, gathering the necessary references from Cpp2IL, and ensuring the separate build targets (NET 6.0 for Silica Listen Servers and Net Standard 2.1 for Silica Dedicated Servers) are accomodated.
 
 ***
 
-## Windows
+## Windows Development Environment
 1. Install [Visual Studio](https://visualstudio.microsoft.com/)
 2. Download the [Mod Template](https://github.com/data-bomb/Silica/raw/main/Silica%20MelonLoader%20Mod.zip)
 3. Place the Mod Template in the Visual Studio templates directory (e.g., `%USERPROFILE%\Documents\Visual Studio 2022\Templates\ProjectTemplates`)
 4. Create a new Project using the Silica Mod template
+5. Gather all references ( see below )
+6. Build using the Build Solution option
 
 ***
 
-## macOS
+## macOS Development Environment
 1. Install [VSCode](https://code.visualstudio.com/docs?dv=osx) or [VSCodium](https://github.com/VSCodium/vscodium/releases) (Search Release Assets for ".dmg")
 2. Install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/sdk-for-vs-code?initial-os=macos)
 3. Download the [Mod Template](https://github.com/data-bomb/Silica/raw/main/Silica%20MelonLoader%20Mod.zip)
 4. Unzip the Mod Template and open `Si_HelloWorld.cs` in the editor
+5. Gather all references ( see below )
+6. Build using the Terminal `dotnet build` command
 
 ***
 
-## References
+## Gather References
 1. Clone the [Silica repository](https://github.com/data-bomb/Silica)
 2. Copy the `include\` directory from the Silica repository into your local environment at the same level as your new Silica Mod project
 ```
@@ -33,15 +37,15 @@
 7. Launch Silica and wait for the game to reach the Main Menu then exit
 8. Navigate to your Silica game directory and copy the following files into the `include\net6.0\` directory
 ```
-0Harmony.dll
-Assembly-CSharp-firstpass.dll
-Assembly-CSharp.dll
-Il2CppInterop.Runtime.dll
-Il2Cppmscorlib.dll
-UnityEngine.dll
-UnityEngine.CoreModule.dll
-UnityEngine.InputLegacyModule.dll
-UnityEngine.PhysicsModule.dll
+MelonLoader\net6\0Harmony.dll
+MelonLoader\Il2CppAssemblies\Assembly-CSharp-firstpass.dll
+MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll
+MelonLoader\net6\Il2CppInterop.Runtime.dll
+MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.InputLegacyModule.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 ```
 9. Create an `include\netstandard2.1\ directory
 10. Download the [Silica Dedicated Server](https://store.steampowered.com/app/2738040/) tool from Steam
@@ -50,12 +54,12 @@ UnityEngine.PhysicsModule.dll
 13. Double-click `launch.bat` and wait for the server to completely initialize before exiting
 14. Navigate to your Silica Dedicated Server directory and copy the following files into the `include\netstandard2.1\` directory
 ```
-0Harmony.dll
-Assembly-CSharp-firstpass.dll
-Assembly-CSharp.dll
-MelonLoader.dll
-UnityEngine.dll
-UnityEngine.CoreModule.dll
-UnityEngine.InputLegacyModule.dll
-UnityEngine.PhysicsModule.dll
+MelonLoader\net35\0Harmony.dll
+Silica_Data\Managed\Assembly-CSharp-firstpass.dll
+Silica_Data\Managed\Assembly-CSharp.dll
+MelonLoader\net35\MelonLoader.dll
+Silica_Data\Managed\UnityEngine.dll
+Silica_Data\Managed\UnityEngine.CoreModule.dll
+Silica_Data\Managed\UnityEngine.InputLegacyModule.dll
+Silica_Data\Managed\UnityEngine.PhysicsModule.dll
 ```
