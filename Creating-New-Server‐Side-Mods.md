@@ -80,4 +80,4 @@ If you see any red stream across the console when you start the server then this
 %USERPROFILE%\Documents\Silica\Server_*.log
 ```
 
-If you need any further help then stop my the [Silica Modder's Discord server](https://discord.com/channels/824561906277810187/1105248874513313894/1190709243473563728).
+If you need any further help then stop by the [Silica Modder's Discord server](https://discord.com/channels/824561906277810187/1105248874513313894/1190709243473563728).
