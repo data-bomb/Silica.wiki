@@ -79,3 +79,5 @@ If you see any red stream across the console when you start the server then this
 (Server/Game Directory)\MelonLoader\Latest.log
 %USERPROFILE%\Documents\Silica\Server_*.log
 ```
+
+If you need any further help then stop my the [Silica Modder's Discord server](https://discord.com/channels/824561906277810187/1105248874513313894/1190709243473563728).
