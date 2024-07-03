@@ -68,7 +68,7 @@ Silica_Data\Managed\UnityEngine.PhysicsModule.dll
 
 ## Loading the Mods
 
-Once you've built a DLL for your mod then place it in the server/game directory's `Mods` sub-directory and then launch the server.
+Once you've built a DLL for your mod then place it in the server/game directory's `Mods` sub-directory and then launch the server. Don't forget that you'll also need to add the Si_AdminMod.dll in the `Mods` sub-directory if you've called out any API methods exposed by the Silica Admin Mod.
 
 ***
 
