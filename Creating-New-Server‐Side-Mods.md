@@ -77,5 +77,5 @@ Once you've built a DLL for your mod then place it in the server/game directory'
 If you see any red stream across the console when you start the server then this indicates some type of error occurred. Unfortunately, each time a new line is added to the server console it moves the console down to the latest message, so it can be easy to miss these messages. Review the log files to diagnose problems:
 ```
 (Server/Game Directory)\MelonLoader\Latest.log
-%USERPROFILE%\Documents\Silica
+%USERPROFILE%\Documents\Silica\Server_*.log
 ```
