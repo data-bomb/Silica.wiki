@@ -63,3 +63,19 @@ Silica_Data\Managed\UnityEngine.CoreModule.dll
 Silica_Data\Managed\UnityEngine.InputLegacyModule.dll
 Silica_Data\Managed\UnityEngine.PhysicsModule.dll
 ```
+
+***
+
+## Loading the Mods
+
+Once you've built a DLL for your mod then place it in the server/game directory's `Mods` sub-directory and then launch the server.
+
+***
+
+## Troubleshooting
+
+If you see any red stream across the console when you start the server then this indicates some type of error occurred. Unfortunately, each time a new line is added to the server console it moves the console down to the latest message, so it can be easy to miss these messages. Review the log files to diagnose problems:
+```
+(Server/Game Directory)\MelonLoader\Latest.log
+%userprofile%\Documents\Silica
+```
