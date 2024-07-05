@@ -5,6 +5,7 @@
 | Admin Mod | Host-only | `!addadmin <player> <powers> <level>` |
 | AFK Manager | Admins with Kick | `!kick <player>`, `!afk` |
 | Auto Teams Mode Select | Admins with Map | `!nextmode <HvH, HvA, HvHvA>` |
+| Basic Balance | Admins with Team | `!team [playername] <teamname>` |
 | Basic Banlist | Admins with Ban | `!ban <player>` |
 | Basic Banlist | Admins with Unban | `!unban <exactname \| steamid>` |
 | Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
@@ -14,6 +15,7 @@
 | Eject | Admins with Eject | `!eject <player>` |
 | Mapcycle | Admins with Map | `!map <mapname>` |
 | Mapcycle | All players | `currentmap`, `nextmap`, `rtv`, `!nominate <mapname>` |
+| Resources | Admins with Cheat | `!resources <amount> [teamname]` |
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
 | Surrender | All players | `!surrender` |
 | Webhooks | All players | `!report <optional: issue>` |
