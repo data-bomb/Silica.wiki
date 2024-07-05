@@ -19,3 +19,4 @@
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
 | Surrender | All players | `!surrender` |
 | Webhooks | All players | `!report <optional: issue>` |
+| Worm Bounty | Admins with Slay | `!devour <playername` |
