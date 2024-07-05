@@ -13,7 +13,7 @@
 | EndRound | Admins with End | `!endround`, `!endgame` | 
 | Eject | Admins with Eject | `!eject <player>` |
 | Mapcycle | Admins with Map | `!map <mapname>` |
-| Mapcycle | All players | `currentmap`, `nextmap`, `rtv` |
+| Mapcycle | All players | `currentmap`, `nextmap`, `rtv`, `!nominate <mapname>` |
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
 | Surrender | All players | `!surrender` |
 | Webhooks | All players | `!report <optional: issue>` |
