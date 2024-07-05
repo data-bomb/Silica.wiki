@@ -6,7 +6,8 @@
 | AFK Manager | Admins with Kick | `!kick <player>`, `!afk` |
 | Auto Teams Mode Select | Admins with Map | `!nextmode <HvH, HvA, HvHvA>` |
 | Basic Balance | Admins with Team | `!team [playername] <teamname>` |
-| Basic Banlist | Admins with Ban | `!ban <player>` |
+| Basic Banlist | Admins with Ban | `!ban <player>`, `!kickban <player>` |
+| Basic Banlist | Admins with Rcon | `!banid <steam64> <name>` |
 | Basic Banlist | Admins with Unban | `!unban <exactname \| steamid>` |
 | Chat Silence | Admins with Mute | `!silence <player>`, `!unsilence <player>` |
 | Commander Management | Admins with Commander | `!demote <Alien, Sol, Centauri>`, `!commanderban <player>`, `!cban <player>`, `!removecommanderban <player>`, `!uncban <player>` |
