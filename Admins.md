@@ -38,6 +38,20 @@ The `CreatedOn` and `LastModifiedOn` fields are Unix timestamps. Websites like h
 
 After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
 
+## Inherited from Game Admins
+
+The game admin system has less granularity to it than the mod admin system and remain separate. The game has 2 admin levels that players can have when they join the server: Root Admin and Standard Admin. If a host has not set up a player as a mod admin but they have one of the 2 game admin levels then there is a default level of mod admin powers provided to that player.
+
+### Standard Game Admin
+
+* Mod Admin Level: 10
+* Mod Admin Powers: Kick, Slay, Map, Commander, End, Eject, Mute, Generic, Teams
+
+### Root Game Admin
+
+* Mod Admin Level: 100
+* Mod Admin Powers: Root (All Powers)
+
 # Powers
 
 In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column.
