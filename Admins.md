@@ -1,6 +1,8 @@
 ![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
 
 # Adding Admins
+Players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
+
 ## In-Game
 In-game is the preferred method of adding admins. Once the host is up and running and the Admin Mod is loaded, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
 `!addadmin <playerName> <Powers> <Level>`
@@ -29,17 +31,14 @@ It's also possible to add a new admin offline by modifying the `Silica\UserData\
   }
 ]
 ```
+
 The `Powers` field is a collection of all of the individual Powers logically ORd together. The `Kick` power is represented by 2^2, restarting the round is the `End` power and represented by 2^10, and the `Commander` power controls demotion/commander restriction permissions and is represented by 2^8. Each of these Powers represents a single bit and they can be added together: 4 + 1024 + 256 = 1284 to get the value that needs to go into the `Powers` field. The Root power, which includes all other powers, is represented by a value of 67108864.
 
 The `CreatedOn` and `LastModifiedOn` fields are Unix timestamps. Websites like https://www.epochconverter.com/ are a good resource to gather this information on a Windows PC.
 
 After making any direct modifications to a .json file, it's usually a good idea to validate that the file is still in the correct format for the next time the server starts up to read the information. (e.g., https://jsonlint.com/)
 
-*** 
-
-Players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
-
-## Powers
+# Powers
 
 In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column.
 | Power  | Letter Code | Considered As Admin |
@@ -73,7 +72,7 @@ In order to be considered an Admin by `IsAdmin` then an admin needs to have at l
 
 ***
 
-## Level
+# Level
 
 The Level is a value between 0 and 255. Admins can use their Powers only in situations where they are targeting someone at the same Level as themselves or a lower Level. Non-Admins are considered as having a Level of 0, so any Admin Power could be used on a non-admin player. Multiple admins can have the same level; for example, a set of Moderator players may have level 80 while a set of Server Administrator players may have a level of 200. In this example, any of the Server Administrator players may target each other, any Moderator, or any non-admin player; however, the Moderator players could not target any of the Server Administrator players.
 
