@@ -126,7 +126,7 @@ Automatically changes the map 20 seconds after the round ends to the next map in
 - Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
 
 ## Repair Facility
-Creates a repair zone for Human factions at the Light Vehicle Factory. Each Light Vehicle Factory has two human-sized doors that open, and to begin repairing vehicles players will need to park the vehicles next to either of the two doors.
+Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light Vehicle Factory has two human-sized doors that open, and to begin repairing vehicles players will need to park the vehicles next to either of the two doors.
 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/72fb422e-b1be-4973-ba35-d316fe18a277)
 
