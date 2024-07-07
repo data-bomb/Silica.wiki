@@ -125,6 +125,8 @@ Automatically changes the map 20 seconds after the round ends to the next map in
 - Note: Changing the mapcycle file currently requires a game restart for the change to be recognized.
 - Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
 
+***
+
 ## Repair Facility
 Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light Vehicle Factory has two human-sized doors that open, and to begin repairing vehicles players will need to park the vehicles next to either of the two doors.
 
@@ -140,6 +142,20 @@ In addition to creating a vehicle repair capability, the mod also allows fine-tu
 * `RepairFacility_Alien_Queen_HealRate` (default: 0.01)
 * `RepairFacility_Alien_Structure_HealRate` (default: 0.01)
 * `RepairFacility_HumanVehicle_HealRate` (default: 0.035)
+
+***
+
+## Resources
+Provides a way to adjust the starting resources for aliens versus human-based teams. This option is made available to hosts to allow dialing in some balance to the games as balance can shift drastically during development. It also provides a non-cheat admin command to adjust resources up to the resource capacity of a team (e.g., the command cannot be used to provide 99999 resources to a team like the built-in cheat command does).
+
+### Admin Commands
+* `!resources <amount> [optional:<teamname>]`
+
+### Preferences
+* `Resources_Humans_StartingAmount` (default: 11000)
+* `Resources_Aliens_StartingAmount` (default: 9000)
+
+***
 
 ## Spawn Configs
 Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). Structures/units can be created the normal way, using console cheats, or using the `!spawn <classname>` command (where valid classnames can be found by typing `spawn` in console)
