@@ -125,6 +125,22 @@ Automatically changes the map 20 seconds after the round ends to the next map in
 - Note: Changing the mapcycle file currently requires a game restart for the change to be recognized.
 - Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
 
+## Repair Facility
+Creates a repair zone for Human factions at the Light Vehicle Factory. Each Light Vehicle Factory has two human-sized doors that open, and to begin repairing vehicles players will need to park the vehicles next to either of the two doors.
+
+![image](https://github.com/data-bomb/Silica/assets/13811329/72fb422e-b1be-4973-ba35-d316fe18a277)
+
+### Preferences
+
+In addition to creating a vehicle repair capability, the mod also allows fine-tuning of all of the repair rates that are built into the game. The default rates are the ones that are set in the base game (as of game version 0.8.57). Each preference value is the percentage of the unit's total health that will be healed every healing cycle. The game and the mods healing cycle is set to trigger once every 5 seconds. (e.g., 1.15% is represented as 0.015). Valid values range between 0.0 and 1.0; although, only smaller values are practical to avoid nearly unkillable unit types.
+* `RepairFacility_HumanInfantry_HealRate` (default: 0.015)
+* `RepairFacility_Alien_SmallUnit_HealRate` (default: 0.02)
+* `RepairFacility_Alien_MediumUnit_HealRate` (default: 0.012)
+* `RepairFacility_Alien_LargeUnit_HealRate` (default: 0.01)
+* `RepairFacility_Alien_Queen_HealRate` (default: 0.01)
+* `RepairFacility_Alien_Structure_HealRate` (default: 0.01)
+* `RepairFacility_HumanVehicle_HealRate` (default: 0.035)
+
 ## Spawn Configs
 Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). Structures/units can be created the normal way, using console cheats, or using the `!spawn <classname>` command (where valid classnames can be found by typing `spawn` in console)
 - Limitations: Currently only structures (along with tech tier status) and units are saved. Bunker capture status, resources mined, and locations of random structures like bunkers and balterium and biotics are not saved yet.
