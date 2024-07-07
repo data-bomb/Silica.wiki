@@ -1,7 +1,7 @@
 ![Silica Logo](https://silicagame.com/_next/static/media/silica_logo.37ea77ee.svg)
 
-# Adding Admins
-Players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
+# Adding Mod Admins
+The game admin system has less granularity to it than the mod admin system and remains separate. For the mod admin system, players can be granted Powers as well as a Level that will determine what commands they have access to and who they can target.
 
 ## In-Game
 In-game is the preferred method of adding admins. Once the host is up and running and the Admin Mod is loaded, admins can be added via the game's in-game chat. Only the host can add/modify/remove admins. The host can issue the chat command:
@@ -40,7 +40,7 @@ After making any direct modifications to a .json file, it's usually a good idea 
 
 ## Inherited from Game Admins
 
-The game admin system has less granularity to it than the mod admin system and remain separate. The game has 2 admin levels that players can have when they join the server: Root Admin and Standard Admin. If a host has not set up a player as a mod admin but they have one of the 2 game admin levels then there is a default level of mod admin powers provided to that player.
+The game has 2 admin levels that players can have when they join the server: Root Admin and Standard Admin. If a host has not set up a player as a mod admin but they have one of the 2 game admin levels then there is a default level of mod admin powers provided to that player.
 
 ### Standard Game Admin
 
