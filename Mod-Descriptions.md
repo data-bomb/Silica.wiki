@@ -112,6 +112,9 @@ Automatically changes the map 20 seconds after the round ends to the next map in
 - Modify the mapcycle as desired. Repeating maps within the mapcycle is acceptable to make some maps more common than others.
 - Note: Changing the mapcycle file currently requires a game restart for the change to be recognized.
 - Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
+### Preferences
+* `Mapcycle_RoundsBeforeMapChange` (default: 2) is the number of rounds that are played on the currentmap before an automatic mapchange to the nextmap in the mapcycle
+* `Mapcycle_DelayBeforeEndgameMapChange_Seconds` (default: 9) is the number of seconds to wait before switching the map after the `Mapcycle_RoundsBeforeMapChange`'th round ends
 
 ***
 
