@@ -4,7 +4,9 @@
 There are several different ways to execute a mod command.
 
 ## In-game Chat
-Mod admins in the game can execute mod admin commands by either prefixing them with `!` or `/`. Admin commands prefixed with a `/` will not display the command the admin used to all palyers while the other prefixes show the command to all players. For example, if an admin (with the Kick power) types `!kick Toasted` in chat then the following would be displayed:
+Mod admins in the game can execute mod admin commands by either prefixing them with `!` or `/`. Admin commands prefixed with a `/` will not display the command the admin used to all palyers while the other prefixes show the command to all players.
+
+For example, if an admin (with the Kick power) types `!kick Toasted` in chat then the following would be displayed:
 
 `Admin: !kick Toasted`
 `Server: Admin kicked Toasted`
