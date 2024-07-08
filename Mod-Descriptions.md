@@ -81,7 +81,7 @@ Allows admins with Mute power to be able to control whether a player can send te
 ## Default Spawn Units
 This allows the host to override the default spawn units based on the team's current tech tier level.
 
-### Preferences
+#### Preferences
 * `DefaultSpawn_Human_TechTier_0` (default: "Soldier_Scout")
 * `DefaultSpawn_Human_TechTier_I` (default: "Soldier_Rifleman")
 * `DefaultSpawn_Human_TechTier_II` (default: "Soldier_Rifleman")
@@ -98,7 +98,7 @@ This allows the host to override the default spawn units based on the team's cur
 ## Eject Player
 Provides an admin command to remove a player from their vehicle.
 
-### Admin Commands
+#### Admin Commands
 * `!eject <playername>` will eject the targeted player from the vehicle they're driving
 
 ***
@@ -106,7 +106,7 @@ Provides an admin command to remove a player from their vehicle.
 ## End Round
 Provides a simple couple mod admin commands as an alternative to the in-game admin `endround` console command.
 
-### Admin Commands
+#### Admin Commands
 * `!endround` or `!endgame` will immediately force the round to end
 
 ***
@@ -114,7 +114,7 @@ Provides a simple couple mod admin commands as an alternative to the in-game adm
 ## [GamePriority](https://github.com/MintLily/GamePriority/releases)
 Can automatically change the priority of the game executable upon launch
 
-### Preferences
+#### Preferences
 * `SetGamePriorityToHigh` (default: false) will elevate the CPU priority of the server if set to true
 
 ***
@@ -128,10 +128,10 @@ Can automatically change the priority of the game executable upon launch
 ## Logging
 The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see. The mod also adds an optional killfeed in the player's console as well as an option to capture performance data from the server at regular intervals.
 
-### Location of Log Files
+#### Location of Log Files
 * Logs are stored in the `Silica\UserData\logs\` directory with filenames in the format `LyyyyMMdd.log`
 
-### Preferences
+#### Preferences
 * `Logging_LogDamage` (default: false) will log all player-involved damage to the log file. Given the number of players on some servers this can contribute to a degradation of performance with too many calls to write damage entries to the log file.
 * `Logging_LogKills_IncludeAIvsPlayer` (default: true) will log a kill if a player kills or dies to an AI-controlled unit
 * `Logging_PlayerConsole_Enable` (default: true) will enable sending certain log events to each player's console
@@ -140,7 +140,7 @@ The main feature of the logging mod is to generate log files in the [Half-Life L
 * `Logging_LogParserPath` (default: "") is the name of the parser file to [parse stats](https://github.com/zawedcvg/Silica/tree/main/ranked) from the `logs\` files
 * `Logging_PythonExePath` (default: "C:\\Users\\A\\Mods\\Silica\\ranked\\venv\\Scripts\\python.exe") is the path to the python.exe that the parser should use. Note that each `\` in the file path should be doubled.
 
-### Performance Monitor
+#### Performance Monitor
 If the `Logging_PerfMonitor_Enable` preference is turned on then the following information is logged to the `Silica\UserData\PerfMonitorData.csv` file:
 * Unix Time
 * Server FPS
@@ -153,7 +153,7 @@ If the `Logging_PerfMonitor_Enable` preference is turned on then the following i
 * Upload Rate (Kbps)
 * Download Rate (Kbps)
 
-### Player Console Logging Events
+#### Player Console Logging Events
 If the `Logging_PlayerConsole_Enable` preference is turned on then the following events are broadcast to all players's console:
 * Round End Victory
 * Team joins/changes
@@ -167,16 +167,16 @@ The following events are broadcast to only teammates' console:
 ## Mapcycle
 This adds a basic mapcycle feature as well the rock the vote feature allowing players to change the map to what they desire without an admin present.
 
-### Admin Commands
+#### Admin Commands
 `!map <mapname>` will immediately switch to the specified map
 
-### Player Commands
+#### Player Commands
 * `rtv` or `!rtv` or `rockthevote` or `!rockthevote` will trigger a map vote when enough people register to vote. The number of players needed to register via rtv depends on the number of players on the server. [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]
 * `!nominate <mapname>` will add a specified map to the map vote if enough people register to vote
 * `nextmap` will say what the next map is the mapcycle and the number of rounds left before the map change will occur
 * `currentmap` will say what the current map is
 
-### Mapcycle File
+#### Mapcycle File
 The mapcycle file is located in `Silica\UserData\mapcycle.txt` and contains one line for each map in the mapcycle. If `mapcycle.txt` does not exist then a default mapcycle is added, which is:
 
 ```
@@ -188,7 +188,7 @@ NarakaCity
 
 _Note: Changing the mapcycle file requires the server to be offline for the changes to be recognized._
 
-### Preferences
+#### Preferences
 * `Mapcycle_RoundsBeforeMapChange` (default: 2) is the number of rounds that are played on the currentmap before an automatic mapchange to the nextmap in the mapcycle
 * `Mapcycle_DelayBeforeEndgameMapChange_Seconds` (default: 9) is the number of seconds to wait before switching to the nextmap in the mapcycle after the `Mapcycle_RoundsBeforeMapChange`'th round ends
 
@@ -197,7 +197,7 @@ _Note: Changing the mapcycle file requires the server to be offline for the chan
 ## No Unit Limits
 Allows hosts to adjust the unit limits for a dedicated server. For listen servers this isn't necessary since there is an in-game slider that allows adjusting these values.
 
-### Preferences
+#### Preferences
 `UnitCap` (default: 0) specifies the unit limits. See table below for what value to select.
 
 | UnitCap Value | Max Human Infantry | Max Human Vehicles | Max Small Aliens | Max Large Aliens |
@@ -216,7 +216,7 @@ Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light 
 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/72fb422e-b1be-4973-ba35-d316fe18a277)
 
-### Preferences
+#### Preferences
 
 In addition to creating a vehicle repair capability, the mod also allows fine-tuning of all of the repair rates that are built into the game. The default rates are the ones that are set in the base game (as of game version 0.8.57). Each preference value is the percentage of the unit's total health that will be healed every healing cycle. The game and the mods healing cycle is set to trigger once every 5 seconds. (e.g., 1.15% is represented as 0.015). Valid values range between 0.0 and 1.0; although, only smaller values are practical to avoid nearly unkillable unit types.
 * `RepairFacility_HumanInfantry_HealRate` (default: 0.015)
@@ -232,10 +232,10 @@ In addition to creating a vehicle repair capability, the mod also allows fine-tu
 ## Resources
 Provides a way to adjust the starting resources for aliens versus human-based teams. This option is made available to hosts to allow dialing in some balance to the games as balance can shift drastically during development. It also provides a non-cheat admin command to adjust resources up to the resource capacity of a team (e.g., the command cannot be used to provide 99999 resources to a team like the built-in cheat command does).
 
-### Admin Commands
+#### Admin Commands
 * `!resources <amount> [optional:<teamname>]` will give (or take) the specified whole number of resources from a team. If no team is specified then the resources are given (or taken) from the admin's current team
 
-### Preferences
+#### Preferences
 * `Resources_Humans_StartingAmount` (default: 11000)
 * `Resources_Aliens_StartingAmount` (default: 9000)
 
@@ -245,7 +245,7 @@ Provides a way to adjust the starting resources for aliens versus human-based te
 Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). Structures/units can be created the normal way, using console cheats, or using the `!spawn <classname>` command (where valid classnames can be found by typing `spawn` in console)
 - Limitations: Currently only structures (along with tech tier status) and units are saved. Bunker capture status, resources mined, and locations of random structures like bunkers and balterium and biotics are not saved yet.
 
-### Admin Commands
+#### Admin Commands
 * `!saveconfig <name>` will generate a config entry of all current structures/units at `Silica\UserData\SpawnConfigs\<name>.json`
 * `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
 * `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
@@ -255,10 +255,10 @@ Allows admins to create elaborate scenarios or simply save and restart a match a
 ## Surrender
 This provides an option for commander and infantry players to end the game prematurely. When a surrender occurs then the team's existing construction, structures, and units are all destroyed.
 
-### Commander Commands
+#### Commander Commands
 * `!surrender` will cause an immediate, irrevocable surrender for the team.
 
-### Infantry Commands
+#### Infantry Commands
 * `!surrender` will cast a vote towards a surrender. The number of infantry players needed to trigger the surrender vote will vary depending on the number of infantry players currently on the team. Each time a new infantry player casts a vote to surrender then the mod will evaluate if enough players have cast votes. The number of infantry players needed to surrender is determined by taking the total number of infantry players on the team and multiplying by 0.31 [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]. 
 
 ***
@@ -266,10 +266,10 @@ This provides an option for commander and infantry players to end the game prema
 ## Webhooks
 This mod will relay any in-game chat to a Discord server and channel of the host's choosing. This does leverage the Steam library for sending web traffic and so if the Webhooks mod is running then it has the consequence of showing that you're "In-game (Silica)" even if it's only the dedicated server that's being launched.
 
-### Player Commands
+#### Player Commands
 * `!report [optional: description of problem]` will tag admins in Discord that help is needed on the server and relay any problem description that was provided
 
-### Preferences
+#### Preferences
 * `Resources_Humans_StartingAmount` (default: 11000)
 * `Webhooks_URL` (default: <blank>) is the URL that the game will relay messages to. The host must [must generate the Webhooks URL](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for their desired Discord server and channel. This URL should be kept private.
 * `Webhooks_Server_Shortname` (default: "Server") will be the name of the sender for any Discord messages
@@ -287,15 +287,15 @@ The default player avatar is:
 ## Worm Bounty
 This mod primarily introduces a bounty program for the death of a Great Worm. If a player-controlled unit deals the final blow to a Great Worm then that player's team is awarded a bounty of resources. This mod also enables an admin command to spawn a Great Worm near someone as well as allow the host to modify some worm-related parameters in the game.
 
-### Admin Commands
+#### Admin Commands
 * `!devour <playername>` will spawn a Great Worm right near the target player
 
-### Worm Bounty Preferences
+#### Worm Bounty Preferences
 * `GreatWorms_Bounty_BaseAmount` (default: 500) will provide the base amount of resources that is guaranteed for the worm bounty
 * `GreatWorms_Bounty_Bonus_NonExplosion` (default: 500) will provide an additional amount if the Great Worm perishes from any non-explosive methods
 * `GreatWorms_Bounty_Bonus_RandomMax` (default: 750) will provide a random aspect to the bounty which will award anywhere from 0 up to the RandomMax (in increments of 10).
 
-### Worm Gameplay Preferences
+#### Worm Gameplay Preferences
 * `GreatWorms_MaxNumber` (default: 2) will adjust the total number of Great Worms allowed on the map at a given time
 * `GreatWorms_SpawnChance` (default: 0.25) will adjust the percentage chance that a Great Worm will try and spawn when a smaller Worm is murdered
 
@@ -304,7 +304,7 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 ## Auto Teams Mode Select
 This was the very first Silica server-side C# mod. This mod chose a pre-defined versus mode (e.g., HvH, HvA, HvHvA) when the versus mode selection screen appeared. This mod was necessary because there were only listen servers when the game was first released and the server host needed to re-select the versus mode every time the map restarted or all players would become stuck, which was problematic when trying to run a listen server unattended. The mod also had an override feature where the host could hold down the spacebar key to manually select the versus mode of their choice. This mod is deprecated because the game added a voting system to select the versus mode each round.
 
-### Preferences
+#### Preferences
 * `VersusAutoSelectMode` where valid configuration options are `"HUMANS_VS_HUMANS"`, `"HUMANS_VS_ALIENS"`, or `"HUMANS_VS_HUMANS_VS_ALIENS"`
 
 ***
@@ -312,7 +312,7 @@ This was the very first Silica server-side C# mod. This mod chose a pre-defined 
 ## Friendly Fire Limits
 Configurable options for hosts to adjust percentages of friendly fire.
 
-### Preferences
+#### Preferences
 * `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.75) allows the given percentage of non-explosive damage to reach friendly units
 * `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.85) allows the given percentage of explosive damage to reach friendly units
 * `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
