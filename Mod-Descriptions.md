@@ -110,11 +110,30 @@ Generates a log file in the Half-Life Log Standard format and replicates the log
 Automatically changes the map 20 seconds after the round ends to the next map in the cycle
 - Launch the game then close it. This generates a `mapcycle.txt` file in your `Silica\UserData` directory
 - Modify the mapcycle as desired. Repeating maps within the mapcycle is acceptable to make some maps more common than others.
-- Note: Changing the mapcycle file currently requires a game restart for the change to be recognized.
+- 
 - Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
+
+### Player Commands and Phrases
+* `rtv` or `!rtv` or `rockthevote` or `!rockthevote` will trigger a map vote when enough people register to vote. The number of players needed to register via rtv depends on the number of players on the server. [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]
+* `!nominate <mapname>` will add a specified map to the map vote if enough people register to vote
+* `nextmap` will say what the next map is the mapcycle and the number of rounds left before the map change will occur
+* `currentmap` will say what the current map is
+
+### Mapcycle File
+The mapcycle file is located in `Silica\UserData\mapcycle.txt` and contains one line for each map in the mapcycle. If `mapcycle.txt` does not exist then a default mapcycle is added, which is:
+
+```
+RiftBasin
+GreatErg
+Badlands
+NarakaCity
+```
+
+_Note: Changing the mapcycle file requires the server to be offline for the changes to be recognized._
+
 ### Preferences
 * `Mapcycle_RoundsBeforeMapChange` (default: 2) is the number of rounds that are played on the currentmap before an automatic mapchange to the nextmap in the mapcycle
-* `Mapcycle_DelayBeforeEndgameMapChange_Seconds` (default: 9) is the number of seconds to wait before switching the map after the `Mapcycle_RoundsBeforeMapChange`'th round ends
+* `Mapcycle_DelayBeforeEndgameMapChange_Seconds` (default: 9) is the number of seconds to wait before switching to the nextmap in the mapcycle after the `Mapcycle_RoundsBeforeMapChange`'th round ends
 
 ***
 
