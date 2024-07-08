@@ -195,3 +195,19 @@ This mod will relay any in-game chat to a Discord server and channel of the host
 * `Webhooks_Default_Avatar_URL` (default: "https://cdn.discordapp.com/icons/663449315876012052/9e482a81d84ee8e750d07c8dbe5b78e4.webp") is the URL of the avatar to show for any Discord messages relayed from a player. If the Steam API key is valid then this will only appear for the first stream of messages and then get replaced with their Steam avatar. The default player avatar is: 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/a9870dcd-9438-45b7-b8ec-1be324740418)
 
+***
+
+## Worm Bounty
+This mod primarily introduces a bounty program for the death of a Great Worm. If a player-controlled unit deals the final blow to a Great Worm then that player's team is awarded a bounty of resources. This mod also enables an admin command to spawn a Great Worm near someone as well as allow the host to modify some worm-related parameters in the game.
+
+### Admin Commands
+* `!devour <playername>` will spawn a Great Worm right near the target player
+
+### Worm Bounty Preferences
+* `GreatWorms_Bounty_BaseAmount` (default: 500) will provide the base amount of resources that is guaranteed for the worm bounty
+* `GreatWorms_Bounty_Bonus_NonExplosion` (default: 500) will provide an additional amount if the Great Worm perishes from any non-explosive methods
+* `GreatWorms_Bounty_Bonus_RandomMax` (default: 750) will provide a random aspect to the bounty which will award anywhere from 0 up to the RandomMax (in increments of 10).
+
+### Worm Gameplay Preferences
+* `GreatWorms_MaxNumber` (default: 2) will adjust the total number of Great Worms allowed on the map at a given time
+* `GreatWorms_SpawnChance` (default: 0.25) will adjust the percentage chance that a Great Worm will try and spawn when a smaller Worm is murdered
