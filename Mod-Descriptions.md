@@ -121,6 +121,22 @@ Automatically changes the map 20 seconds after the round ends to the next map in
 
 ***
 
+## No Unit Limits
+Allows hosts to adjust the unit limits for a dedicated server. For listen servers this isn't necessary since there is an in-game slider that allows adjusting these values.
+
+### Preferences
+`UnitCap` (default: 0) specifies the unit limits. See table below for what value to select.
+
+| UnitCap Value | Max Human Infantry | Max Human Vehicles | Max Small Aliens | Max Large Aliens |
+| 0 | inf. | inf. | inf. | inf. |
+| 1 | 30 | 60 | 60 | 120 |
+| 2 | 60 | 120 | 120 | 240 |
+| 3 | 90 | 180 | 180 | 360 |
+| ... | ... | ... | ... | ... |
+| n | `30*n` | `60*n` | `60*n` | `120*n` |
+
+***
+
 ## Repair Facility
 Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light Vehicle Factory has two human-sized doors that open, and to begin repairing vehicles players will need to park the vehicles next to either of the two doors.
 
