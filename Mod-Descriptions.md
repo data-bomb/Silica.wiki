@@ -93,9 +93,9 @@ Allows `!endround` and `!endgame` admin commands to force the current round to e
 
 ## [GamePriority](https://github.com/MintLily/GamePriority/releases)
 Can automatically change the priority of the game executable upon launch
-- Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `SetGamePriorityToHigh`
-- Valid configuration options are `true` or `false`
-- Testing Status: Confirmed working
+
+### Preferences
+* `SetGamePriorityToHigh` (default: false) will elevate the CPU priority of the server if set to true
 
 ## Headquarterless Humans Lose
 Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
