@@ -60,28 +60,38 @@ As an alternative, if the host would like to enforce a maximum of 2 player diffe
 
 When the Prevent_EarlySwitching is enabled (set to true) then it will prevent switches to another team for the first seconds (the number of seconds defined by Prevent_EarlySwitching_ForSeconds).
 
+***
+
 ## Chat Silence
-Allows admins with Mute power to be able to !silence and !unsilence
-- Testing Status: Confirmed working
+Allows admins with Mute power to be able to control whether a player can send text chat messages to any other players on the server.
+
+### Admin Commands
+* `!silence <player>` will stop the server from relaying any chat messages from the targeted player for their player session
+* `!unsilence <player>` will re-allow the targeted player to communicate to others via chat messages
+
+***
 
 ## Commander Management
-Randomly selects a team's commander from the pool of qualified applicants when the round starts. Allows `!demote <team>` admin command as well as `!cmdrban <player>` which retains memory of players not allowed to play commander across server instances in a Json file. Prevents the same commander from being randomly chosen two consecutive rounds.
+(TODO) Randomly selects a team's commander from the pool of qualified applicants when the round starts. Allows `!demote <team>` admin command as well as `!cmdrban <player>` which retains memory of players not allowed to play commander across server instances in a Json file. Prevents the same commander from being randomly chosen two consecutive rounds.
 - Bans are stored in the `Silica\UserData\commander_bans.json` file
 - Testing Status: Commanders need to push T to re-select Commamder but their spot is being reserved by the server. Additional troubleshooting needed to make it a seemless promotion to commander.
 
+***
+
 ## Default Spawn Units
-Allows hosts to change the default spawn units based on the team's current tech tier level.
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file with the following defaults:
-- DefaultSpawn_Human_TechTier_0: "Soldier_Scout"
-- DefaultSpawn_Human_TechTier_I: "Soldier_Rifleman"
-- DefaultSpawn_Human_TechTier_II: "Soldier_Marksman"
-- DefaultSpawn_Human_TechTier_III: "Soldier_Marksman"
-- DefaultSpawn_Human_TechTier_IV: "Soldier_Commando"
-- DefaultSpawn_Alien_TechTier_0: "Crab"
-- DefaultSpawn_Alien_TechTier_I: "Crab_Horned"
-- DefaultSpawn_Alien_TechTier_II: "Wasp"
-- DefaultSpawn_Alien_TechTier_III: "Wasp"
-- DefaultSpawn_Alien_TechTier_IV: "Wasp"
+This allows the host to override the default spawn units based on the team's current tech tier level.
+
+### Preferences
+* `DefaultSpawn_Human_TechTier_0` (default: "Soldier_Scout")
+* `DefaultSpawn_Human_TechTier_I` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_II` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_III` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_IV` (default: "Soldier_Commando")
+* `DefaultSpawn_Alien_TechTier_0` (default: "Crab")
+* `DefaultSpawn_Alien_TechTier_I` (default: "Crab_Horned")
+* `DefaultSpawn_Alien_TechTier_II` (default: "Wasp")
+* `DefaultSpawn_Alien_TechTier_III` (default: "Wasp")
+* `DefaultSpawn_Alien_TechTier_IV` (default: "Wasp")
 
 ***
 
