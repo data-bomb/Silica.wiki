@@ -101,19 +101,54 @@ Can automatically change the priority of the game executable upon launch
 Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
 - Testing Status: Confirmed working
 
+***
+
 ## Logging
-Generates a log file in the Half-Life Log Standard format and replicates the log details to the server console.
-- Logs are stored in the `Silica\UserData\logs\` directory with filenames in the format `LyyyyMMdd.log`
-- Testing Status: Several bugs need to be addressed that prevent some current log entries from succeeding.
+The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see.
+
+### Location of Log Files
+* Logs are stored in the `Silica\UserData\logs\` directory with filenames in the format `LyyyyMMdd.log`
+
+### Preferences
+* `Logging_LogDamage` (default: false) will log all player-involved damage to the log file. Given the number of players on some servers this can contribute to a degradation of performance with too many calls to write damage entries to the log file.
+* `Logging_LogKills_IncludeAIvsPlayer` (default: true) will log a kill if a player kills or dies to an AI-controlled unit
+* `Logging_PlayerConsole_Enable` (default: true) will enable sending certain log events to each player's console
+* `Logging_PerfMonitor_Enable` (default: true) will enable recording performance data from the server into a CSV file
+* `Logging_PerfMonitor_LogInterval` (default: 60.0) is the number of seconds between when performance data is captured
+* `Logging_LogParserPath` (default: "") is the name of the parser file to [parse stats](https://github.com/zawedcvg/Silica/tree/main/ranked) from the `logs\` files
+* `Logging_PythonExePath` (default: "C:\\Users\\A\\Mods\\Silica\\ranked\\venv\\Scripts\\python.exe") is the path to the python.exe that the parser should use. Note that each `\` in the file path should be doubled.
+
+### Performance Monitor
+If the `Logging_PerfMonitor_Enable` preference is turned on then the following information is logged to the `Silica\UserData\PerfMonitorData.csv` file:
+* Unix Time
+* Server FPS
+* Player Count
+* Structure Count
+* Construction Sites Count
+* Network Component Count
+* Unit Count
+* Units with Lights On Count
+* Upload Rate (Kbps)
+* Download Rate (Kbps)
+
+### Player Console Logging Events
+If the `Logging_PlayerConsole_Enable` preference is turned on then the following events are broadcast to all players's console:
+* Round End Victory
+* Team joins/changes
+* Player-involved kills/deaths
+
+The following events are broadcast to only teammates' console:
+* Players killing structures
+
+***
 
 ## Mapcycle
-Automatically changes the map 20 seconds after the round ends to the next map in the cycle
-- Launch the game then close it. This generates a `mapcycle.txt` file in your `Silica\UserData` directory
-- Modify the mapcycle as desired. Repeating maps within the mapcycle is acceptable to make some maps more common than others.
-- 
-- Testing Status: Users report extremely dark screens after the map change. May not be suitable for servers at this time until the underyling cause is fixed.
+This adds a basic mapcycle feature as well the rock the vote feature allowing players to change the map to what they desire without an admin present.
 
-### Player Commands and Phrases
+### Admin Commands
+`!map <mapname>` will immediately switch to the specified map
+
+### Player Commands
 * `rtv` or `!rtv` or `rockthevote` or `!rockthevote` will trigger a map vote when enough people register to vote. The number of players needed to register via rtv depends on the number of players on the server. [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]
 * `!nominate <mapname>` will add a specified map to the map vote if enough people register to vote
 * `nextmap` will say what the next map is the mapcycle and the number of rounds left before the map change will occur
