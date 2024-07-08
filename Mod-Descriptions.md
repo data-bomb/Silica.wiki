@@ -162,7 +162,7 @@ Allows admins to create elaborate scenarios or simply save and restart a match a
 * `!spawn <classname>` will spawn a given structure/unit at the admin's current location
 * `!undospawn` will remove the last structure/unit spawned with the `!spawn` command
 
-## Surrender Command
+## Surrender
 This provides an option for commander and infantry players to end the game prematurely. When a surrender occurs then the team's existing construction, structures, and units are all destroyed.
 
 ### Commander Commands
@@ -170,3 +170,28 @@ This provides an option for commander and infantry players to end the game prema
 
 ### Infantry Commands
 * `!surrender` will cast a vote towards a surrender. The number of infantry players needed to trigger the surrender vote will vary depending on the number of infantry players currently on the team. Each time a new infantry player casts a vote to surrender then the mod will evaluate if enough players have cast votes. The number of infantry players needed to surrender is determined by taking the total number of infantry players on the team and multiplying by 0.31 [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]. 
+
+***
+
+## Tech Glitch
+This was an attempt to correct a game bug involving a de-sync between the server and players on the current tech tier level. This mod was found to not be helpful in the majority of cases because of the location of the de-sync. The mod assumed the de-sync was on the player side and the server simply needed to re-send what it thought was the tech tier; however, this player-oriented de-sync only occurred roughly 20% of the time. In the other 80%, the server itself had the wrong information and the `!techglitch` command did not fix the problem. This mod is deprecated because a game patch largely addressed these de-sync issues.
+
+***
+
+## Webhooks
+This mod will relay any in-game chat to a Discord server and channel of the host's choosing. This does leverage the Steam library for sending web traffic and so if the Webhooks mod is running then it has the consequence of showing that you're "In-game (Silica)" even if it's only the dedicated server that's being launched.
+
+### Player Commands
+* `!report [optional: description of problem]` will tag admins in Discord that help is needed on the server and relay any problem description that was provided
+
+### Preferences
+* `Resources_Humans_StartingAmount` (default: 11000)
+* `Webhooks_URL` (default: <blank>) is the URL that the game will relay messages to. The host must [must generate the Webhooks URL](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for their desired Discord server and channel. This URL should be kept private.
+* `Webhooks_Server_Shortname` (default: "Server") will be the name of the sender for any Discord messages
+* `Webhooks_Report_To_Role` (default: <blank>) is the [Discord server Role ID](https://www.itgeared.com/how-to-get-role-id-on-discord/#method-2-using-developer-mode) that should be tagged whenever a player issues a `!report` command.
+* `Webhooks_Steam_API_Key` (default: <blank>) is the [API key provided by Steam](https://steamcommunity.com/dev) to interface with Steam to grab a player's avatar. This API key should be kept private.
+* `Webhooks_Server_Avatar_URL` (default: "https://cdn.discordapp.com/icons/824561906277810187/d2f40915db72206f36abb46975655434.webp") is the URL of the avatar to show for any Discord messages sent from the server. The default server avatar is: 
+![image](https://github.com/data-bomb/Silica/assets/13811329/4122acd2-66b2-4679-9a41-693ce460eb1e)
+* `Webhooks_Default_Avatar_URL` (default: "https://cdn.discordapp.com/icons/663449315876012052/9e482a81d84ee8e750d07c8dbe5b78e4.webp") is the URL of the avatar to show for any Discord messages relayed from a player. If the Steam API key is valid then this will only appear for the first stream of messages and then get replaced with their Steam avatar. The default player avatar is: 
+![image](https://github.com/data-bomb/Silica/assets/13811329/a9870dcd-9438-45b7-b8ec-1be324740418)
+
