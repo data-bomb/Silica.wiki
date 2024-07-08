@@ -4,7 +4,7 @@
 
 ## Installing Mods
 
-To install any MelonLoader mod, place the `.dll` file in the `Silica\Mods` directory when the server is offline. Any specialized installation instructions will be mod-specific and found below.
+To install any MelonLoader mod, place the `.dll` file in the `Silica\Mods` directory when the server is offline. Any specialized installation instructions will be mod-specific and found below. Most of the mods discussed here are included in the Releases section; however, some are external and a link is provided in the title of the mod to the download location for those mods.
 
 ## Prerequisites
 
