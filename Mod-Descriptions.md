@@ -163,5 +163,10 @@ Allows admins to create elaborate scenarios or simply save and restart a match a
 * `!undospawn` will remove the last structure/unit spawned with the `!spawn` command
 
 ## Surrender Command
-Allows each team's commander to use a `!surrender` command to give up early
-- Testing Status: Confirmed working
+This provides an option for commander and infantry players to end the game prematurely. When a surrender occurs then the team's existing construction, structures, and units are all destroyed.
+
+### Commander Player Commands
+* `!surrender` will cause an immediate, irrevocable surrender for the team.
+
+### Infantry Player Commands
+* `!surrender` will cast a vote towards a surrender. The number of infantry players needed to trigger the surrender vote will vary depending on the number of infantry players currently on the team. Each time a new infantry player casts a vote to surrender then the mod will evaluate if enough players have cast votes. The number of infantry players needed to surrender is determined by taking the total number of infantry players on the team and multiplying by 0.31 [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]. 
