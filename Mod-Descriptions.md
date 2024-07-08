@@ -143,7 +143,7 @@ In addition to creating a vehicle repair capability, the mod also allows fine-tu
 Provides a way to adjust the starting resources for aliens versus human-based teams. This option is made available to hosts to allow dialing in some balance to the games as balance can shift drastically during development. It also provides a non-cheat admin command to adjust resources up to the resource capacity of a team (e.g., the command cannot be used to provide 99999 resources to a team like the built-in cheat command does).
 
 ### Admin Commands
-* `!resources <amount> [optional:<teamname>]`
+* `!resources <amount> [optional:<teamname>]` will give (or take) the specified whole number of resources from a team. If no team is specified then the resources are given (or taken) from the admin's current team
 
 ### Preferences
 * `Resources_Humans_StartingAmount` (default: 11000)
@@ -154,9 +154,13 @@ Provides a way to adjust the starting resources for aliens versus human-based te
 ## Spawn Configs
 Allows admins to create elaborate scenarios or simply save and restart a match at a given point (with limitations). Structures/units can be created the normal way, using console cheats, or using the `!spawn <classname>` command (where valid classnames can be found by typing `spawn` in console)
 - Limitations: Currently only structures (along with tech tier status) and units are saved. Bunker capture status, resources mined, and locations of random structures like bunkers and balterium and biotics are not saved yet.
-- `!saveconfig <name>` will generate a config entry of all current structures/units at `Silica\UserData\SpawnConfigs\<name>.json`
-- `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
-- `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
+
+### Admin Commands
+* `!saveconfig <name>` will generate a config entry of all current structures/units at `Silica\UserData\SpawnConfigs\<name>.json`
+* `!loadconfig <name>` will remove all current structures/units and load the structures/units from the specified config file
+* `!addconfig <name>` will keep all current structures/units and add the structures/units from the specified config file
+* `!spawn <classname>` will spawn a given structure/unit at the admin's current location
+* `!undospawn` will remove the last structure/unit spawned with the `!spawn` command
 
 ## Surrender Command
 Allows each team's commander to use a `!surrender` command to give up early
