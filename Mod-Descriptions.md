@@ -285,6 +285,8 @@ This mod will relay any in-game chat to a Discord server and channel of the host
 * `Webhooks_URL` (default: <blank>) is the URL that the game will relay messages to. The host must [must generate the Webhooks URL](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for their desired Discord server and channel. This URL should be kept private.
 * `Webhooks_Server_Shortname` (default: "Server") will be the name of the sender for any Discord messages
 * `Webhooks_Report_To_Role` (default: <blank>) is the [Discord server Role ID](https://www.itgeared.com/how-to-get-role-id-on-discord/#method-2-using-developer-mode) that should be tagged whenever a player issues a `!report` command.
+![image](https://github.com/data-bomb/Silica/assets/13811329/c53509e3-7d58-4a1b-a598-c2d5ea43e625)
+
 * `Webhooks_Steam_API_Key` (default: <blank>) is the [API key provided by Steam](https://steamcommunity.com/dev) to interface with Steam to grab a player's avatar. This API key should be kept private.
 * `Webhooks_Server_Avatar_URL` (default: "https://cdn.discordapp.com/icons/824561906277810187/d2f40915db72206f36abb46975655434.webp") is the URL of the avatar to show for any Discord messages sent from the server.
 The default server avatar is: 
