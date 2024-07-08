@@ -104,7 +104,7 @@ Just like the Alien team losing their last Nest, when a Human team loses their l
 ***
 
 ## Logging
-The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see.
+The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see. The mod also adds an optional killfeed in the player's console as well as an option to capture performance data from the server at regular intervals.
 
 ### Location of Log Files
 * Logs are stored in the `Silica\UserData\logs\` directory with filenames in the format `LyyyyMMdd.log`
