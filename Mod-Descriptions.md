@@ -19,35 +19,35 @@ _Note: It is not possible to adjust preferences in the preference file when the 
 # Mod Descriptions
 
 ## Admin Mod
-Allows host to use `!addadmin` command and extends admin methods to the game's Player class for use with other mods
+(TODO) Allows host to use `!addadmin` command and extends admin methods to the game's Player class for use with other mods
 - Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `Admin_AllowTeamChatCommands`
 - Admins are stored in the `Silica\UserData\admins.json` file
 - Testing Status: Mostly tested
 
 ## AFK Manager
-Allows `!afk <player>` and `!kick <player>` admin commands to soft-disconnect clients who are then free to rejoin within the server session.
+(TODO) Allows `!afk <player>` and `!kick <player>` admin commands to soft-disconnect clients who are then free to rejoin within the server session.
 - Future Plans: Add timers with AFK counters to track players who are not on a team
 - Testing Status: Limited testing
 
 ## Announcements
-Automatically sends out pre-defined announcement text in the server chat at regular intervals.
+(TODO) Automatically sends out pre-defined announcement text in the server chat at regular intervals.
 - Store the server's announcements in a file called `announcements.txt` in your `Silica\UserData` directory with one line per announcement
 - Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `Announcements_SecondsBetweenMessages` (default: 420)
 - Valid configuration options are integer values greater than 0
 
 ## Anti-Grief (Si_AutoKickNegativeKills)
-Notifies everyone of team-kills in public chat and automatically kicks players who go below a certain kill point threshold
+(TODO) Notifies everyone of team-kills in public chat and automatically kicks players who go below a certain kill point threshold
 - Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `AutoKickNegativeKillsThreshold`
 - Valid configuration options are any negative number representing targeted negative kill threshold (default `-80`)
 - Testing Status: Kick functionality has not been encountered/tested at this time. Everything else tested.
 
 ## Basic Banlist
-Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
+(TODO) Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
 - Bans are stored in the `Silica\UserData\banned_users.json` file
 - Testing Status: Mostly tested. Kick GUI functionality has not been encountered/tested at this time. Everything else tested.
 
 ## Basic Team Balance
-Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
+(TODO) Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
 - Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `TeamBalance_TwoTeam_Divisor` (default: 8.0), `TeamBalance_TwoTeam_Addend` (default: 1.0), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), `TeamBalance_ThreeTeam_Addend` (default: 0.0), `TeamBalance_Prevent_EarlySwitching` (default: false), and `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 360). 
 - Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero. Valid configuration options are true/false for Prevent_EarlySwitching. Valid configuration options are any positive whole number (e.g., 300) for Prevent_EarlySwitching_For_Seconds.
 - Testing Status: Mostly tested. Configuration options are currently untested.
