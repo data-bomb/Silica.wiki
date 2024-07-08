@@ -229,10 +229,14 @@ This was the very first Silica server-side C# mod. This mod chose a pre-defined 
 ***
 
 ## Friendly Fire Limits
-Configurable options for hosts to adjust percentages of friendly fire. The Unit to Unit multiplier controls how much damage a unit (e.g., creature, soldier, vehicle) does to a friendly unit. The Structure Non-Explosion multiplier controls how much damage is done by any damage type other than explosion to friendly structures. The Structure Explosion multiplier controls how much damage is done by just explosions to friendly structures.
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.8), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
-- Valid configuration options are decimal values between 0.0 and 1.0
-- There is also a separate config option for `FriendlyFire_Passthrough_Harvester_Damage` which accepts either true or false
+Configurable options for hosts to adjust percentages of friendly fire.
+
+### Preferences
+* `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.75) allows the given percentage of non-explosive damage to reach friendly units
+* `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.85) allows the given percentage of explosive damage to reach friendly units
+* `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
+* `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65) allows the given percentage of explosive damage to reach friendly structures
+* `FriendlyFire_Passthrough_Harvester_Damage` (default: true) allows all damage done to a Harvester to ignore any of the friendly fire limitations
 
 ***
 
