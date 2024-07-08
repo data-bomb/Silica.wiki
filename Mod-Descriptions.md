@@ -65,7 +65,7 @@ When the Prevent_EarlySwitching is enabled (set to true) then it will prevent sw
 ## Chat Silence
 Allows admins with Mute power to be able to control whether a player can send text chat messages to any other players on the server.
 
-### Admin Commands
+#### Admin Commands
 * `!silence <player>` will stop the server from relaying any chat messages from the targeted player for their player session
 * `!unsilence <player>` will re-allow the targeted player to communicate to others via chat messages
 
