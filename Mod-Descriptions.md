@@ -196,9 +196,11 @@ This mod will relay any in-game chat to a Discord server and channel of the host
 * `Webhooks_Server_Shortname` (default: "Server") will be the name of the sender for any Discord messages
 * `Webhooks_Report_To_Role` (default: <blank>) is the [Discord server Role ID](https://www.itgeared.com/how-to-get-role-id-on-discord/#method-2-using-developer-mode) that should be tagged whenever a player issues a `!report` command.
 * `Webhooks_Steam_API_Key` (default: <blank>) is the [API key provided by Steam](https://steamcommunity.com/dev) to interface with Steam to grab a player's avatar. This API key should be kept private.
-* `Webhooks_Server_Avatar_URL` (default: "https://cdn.discordapp.com/icons/824561906277810187/d2f40915db72206f36abb46975655434.webp") is the URL of the avatar to show for any Discord messages sent from the server. The default server avatar is: 
+* `Webhooks_Server_Avatar_URL` (default: "https://cdn.discordapp.com/icons/824561906277810187/d2f40915db72206f36abb46975655434.webp") is the URL of the avatar to show for any Discord messages sent from the server.
+The default server avatar is: 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/4122acd2-66b2-4679-9a41-693ce460eb1e)
-* `Webhooks_Default_Avatar_URL` (default: "https://cdn.discordapp.com/icons/663449315876012052/9e482a81d84ee8e750d07c8dbe5b78e4.webp") is the URL of the avatar to show for any Discord messages relayed from a player. If the Steam API key is valid then this will only appear for the first stream of messages and then get replaced with their Steam avatar. The default player avatar is: 
+* `Webhooks_Default_Avatar_URL` (default: "https://cdn.discordapp.com/icons/663449315876012052/9e482a81d84ee8e750d07c8dbe5b78e4.webp") is the URL of the avatar to show for any Discord messages relayed from a player. If the Steam API key is valid then this will only appear for the first stream of messages and then get replaced with their Steam avatar.
+The default player avatar is: 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/a9870dcd-9438-45b7-b8ec-1be324740418)
 
 ***
