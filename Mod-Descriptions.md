@@ -62,6 +62,17 @@ When the Prevent_EarlySwitching is enabled (set to true) then it will prevent sw
 
 ***
 
+## Better Spawns
+This allows the host to change the location of where player's respawn to. Currently each HQ in the game adds 16 spawn points while each Barracks adds only 4 spawn points, and the default spawn methods choose a random spawn point. So, unless there are 4 Barracks for each HQ then players are more likely spawned at an HQ location. This provides the host options to change the behavior and favor a Barracks location as the initial spawn.
+
+#### Preferences
+* `BetterSpawns_Humans_SetReselectSpawns` (default: true), is triggered whenever a Human player uses 'T' to respawn, and (if enabled) this will find a random barracks
+* `BetterSpawns_Humans_SetInitialSpawns` (default: true), is triggered whenever a Human player respawns, and (if enabled) this will find the closest barracks to where they died
+* `BetterSpawns_Aliens_SetReselectSpawns` (default: true), is triggered whenever an Alien player uses 'T' to respawn, and (if enabled) this will find a random Lesser Spawn
+* `BetterSpawns_Aliens_SetInitialSpawns` (default: true), is triggered whenever an Alien player respawns, and (if enabled) this doesn't do anything yet. eventually I want to make a smarter algo to find Lesser Spawns closer to Greater+ Spawns so Alien players can get back into the fight quicker
+
+***
+
 ## Chat Silence
 Allows admins with Mute power to be able to control whether a player can send text chat messages to any other players on the server.
 
