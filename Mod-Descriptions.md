@@ -128,6 +128,7 @@ Allows hosts to adjust the unit limits for a dedicated server. For listen server
 `UnitCap` (default: 0) specifies the unit limits. See table below for what value to select.
 
 | UnitCap Value | Max Human Infantry | Max Human Vehicles | Max Small Aliens | Max Large Aliens |
+|---------:|------|------|------|------|
 | 0 | inf. | inf. | inf. | inf. |
 | 1 | 30 | 60 | 60 | 120 |
 | 2 | 60 | 120 | 120 | 240 |
