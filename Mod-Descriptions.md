@@ -10,6 +10,12 @@ To install any MelonLoader mod, place the `.dll` file in the `Silica\Mods` direc
 
 All of the mods in the release package require the Admin Mod (`Si_AdminMod.dll`) to be installed in the `Silica\Mods` directory.
 
+## Adjusting Mod Preferences
+
+If a mod creates a preference then this will appear in the MelonLoader preferences file: `Silica\UserData\MelonPreferences.cfg`. Most mods will place their preferences under the Silica category. In order to have the preference appear in the preferences file the mods must be loaded and then the server must be cleanly shut down. One of the last lines you'll see in the server console when cleanly shutting down the server is: `Preferences Saved!` which means that the preferences file was updated and any missing preferences were placed in there with the default values.
+
+Note: It is not possible to adjust preferences in the preference file when the server is running. If a host needs to adjust a preference on-the-fly then there is a command to do that in the server console.
+
 # Mod Descriptions
 
 ## Admin Mod
@@ -215,10 +221,11 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 # Deprecated Mods
 
 ## Auto Teams Mode Select
+This was the very first Silica server-side mod. This mod chose a pre-defined versus mode (e.g., HvH, HvA, HvHvA) when the versus mode selection screen appeared. This mod is deprecated because the game added a voting system to select the versus mode each round.
+
 Automatically selects the mode (e.g., Humans vs. Aliens) of your choice each time the listen server restarts. This is a must have for unattended operation and much more reliable than the initial approach of an AutoHotKey script.
 - Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `VersusAutoSelectMode`
 - Valid configuration options are `"HUMANS_VS_HUMANS"`, `"HUMANS_VS_ALIENS"`, or `"HUMANS_VS_HUMANS_VS_ALIENS"`
-- Testing Status: Confirmed working
 
 ***
 
