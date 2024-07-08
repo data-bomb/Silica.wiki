@@ -16,7 +16,7 @@ But if an admin types `/kick Toasted` in chat then only the following would be d
 `Server: Admin kicked Toasted`
 
 ## Server Console
-From the server console the host can use any mod admin command prefixed by `sam_`. For example, `sam_silence <player>` will prevent the targeted player from talking.
+From the server console the host can use any mod admin command prefixed by `sam_`. For example, `sam_silence Toasted` will prevent the player named Toasted from having any of their chat messages displayed to anyone else.
 
 # Mod Command Overview
 
