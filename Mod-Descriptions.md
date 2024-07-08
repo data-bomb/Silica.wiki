@@ -82,14 +82,24 @@ Allows hosts to change the default spawn units based on the team's current tech 
 - DefaultSpawn_Alien_TechTier_II: "Wasp"
 - DefaultSpawn_Alien_TechTier_III: "Wasp"
 - DefaultSpawn_Alien_TechTier_IV: "Wasp"
-- Testing Status: Confirmed working
+
+***
 
 ## Eject Player
-Allows admins to target a player and eject that player from the vehicle they're driving using the `!eject <player>` command
+Provides an admin command to remove a player from their vehicle.
+
+### Admin Commands
+* `!eject <playername>` will eject the targeted player from the vehicle they're driving
+
+***
 
 ## End Round
-Allows `!endround` and `!endgame` admin commands to force the current round to end.
-- Testing Status: Confirmed working
+Provides a simple couple mod admin commands as an alternative to the in-game admin `endround` console command.
+
+### Admin Commands
+* `!endround` or `!endgame` will immediately force the round to end
+
+***
 
 ## [GamePriority](https://github.com/MintLily/GamePriority/releases)
 Can automatically change the priority of the game executable upon launch
@@ -97,8 +107,10 @@ Can automatically change the priority of the game executable upon launch
 ### Preferences
 * `SetGamePriorityToHigh` (default: false) will elevate the CPU priority of the server if set to true
 
+***
+
 ## Headquarterless Humans Lose
-Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
+(TODO) Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
 - Testing Status: Confirmed working
 
 ***
