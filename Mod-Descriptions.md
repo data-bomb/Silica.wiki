@@ -64,7 +64,7 @@ When the Prevent_EarlySwitching is enabled (set to true) then it will prevent sw
 Allows admins with Mute power to be able to !silence and !unsilence
 - Testing Status: Confirmed working
 
-## Commander Management (Si_CommManagement)
+## Commander Management
 Randomly selects a team's commander from the pool of qualified applicants when the round starts. Allows `!demote <team>` admin command as well as `!cmdrban <player>` which retains memory of players not allowed to play commander across server instances in a Json file. Prevents the same commander from being randomly chosen two consecutive rounds.
 - Bans are stored in the `Silica\UserData\commander_bans.json` file
 - Testing Status: Commanders need to push T to re-select Commamder but their spot is being reserved by the server. Additional troubleshooting needed to make it a seemless promotion to commander.
@@ -97,7 +97,7 @@ Configurable options for hosts to adjust percentages of friendly fire. The Unit 
 - Valid configuration options are decimal values between 0.0 and 1.0
 - There is also a separate config option for `FriendlyFire_Passthrough_Harvester_Damage` which accepts either true or false
 
-## GamePriority (https://github.com/MintLily/GamePriority/releases)
+## [GamePriority](https://github.com/MintLily/GamePriority/releases)
 Can automatically change the priority of the game executable upon launch
 - Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `SetGamePriorityToHigh`
 - Valid configuration options are `true` or `false`
