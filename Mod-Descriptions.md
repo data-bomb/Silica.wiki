@@ -35,12 +35,6 @@ Notifies everyone of team-kills in public chat and automatically kicks players w
 - Valid configuration options are any negative number representing targeted negative kill threshold (default `-80`)
 - Testing Status: Kick functionality has not been encountered/tested at this time. Everything else tested.
 
-## Auto Teams Mode Select
-Automatically selects the mode (e.g., Humans vs. Aliens) of your choice each time the listen server restarts. This is a must have for unattended operation and much more reliable than the initial approach of an AutoHotKey script.
-- Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `VersusAutoSelectMode`
-- Valid configuration options are `"HUMANS_VS_HUMANS"`, `"HUMANS_VS_ALIENS"`, or `"HUMANS_VS_HUMANS_VS_ALIENS"`
-- Testing Status: Confirmed working
-
 ## Basic Banlist
 Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
 - Bans are stored in the `Silica\UserData\banned_users.json` file
@@ -90,12 +84,6 @@ Allows admins to target a player and eject that player from the vehicle they're 
 ## End Round
 Allows `!endround` and `!endgame` admin commands to force the current round to end.
 - Testing Status: Confirmed working
-
-## Friendly Fire Limits
-Configurable options for hosts to adjust percentages of friendly fire. The Unit to Unit multiplier controls how much damage a unit (e.g., creature, soldier, vehicle) does to a friendly unit. The Structure Non-Explosion multiplier controls how much damage is done by any damage type other than explosion to friendly structures. The Structure Explosion multiplier controls how much damage is done by just explosions to friendly structures.
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.8), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
-- Valid configuration options are decimal values between 0.0 and 1.0
-- There is also a separate config option for `FriendlyFire_Passthrough_Harvester_Damage` which accepts either true or false
 
 ## [GamePriority](https://github.com/MintLily/GamePriority/releases)
 Can automatically change the priority of the game executable upon launch
@@ -190,11 +178,6 @@ This provides an option for commander and infantry players to end the game prema
 
 ***
 
-## Tech Glitch
-This was an attempt to correct a game bug involving a de-sync between the server and players on the current tech tier level. This mod was found to not be helpful in the majority of cases because of the location of the de-sync. The mod assumed the de-sync was on the player side and the server simply needed to re-send what it thought was the tech tier; however, this player-oriented de-sync only occurred roughly 20% of the time. In the other 80%, the server itself had the wrong information and the `!techglitch` command did not fix the problem. This mod is deprecated because a game patch largely addressed these de-sync issues.
-
-***
-
 ## Webhooks
 This mod will relay any in-game chat to a Discord server and channel of the host's choosing. This does leverage the Steam library for sending web traffic and so if the Webhooks mod is running then it has the consequence of showing that you're "In-game (Silica)" even if it's only the dedicated server that's being launched.
 
@@ -228,3 +211,24 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 ### Worm Gameplay Preferences
 * `GreatWorms_MaxNumber` (default: 2) will adjust the total number of Great Worms allowed on the map at a given time
 * `GreatWorms_SpawnChance` (default: 0.25) will adjust the percentage chance that a Great Worm will try and spawn when a smaller Worm is murdered
+
+# Deprecated Mods
+
+## Auto Teams Mode Select
+Automatically selects the mode (e.g., Humans vs. Aliens) of your choice each time the listen server restarts. This is a must have for unattended operation and much more reliable than the initial approach of an AutoHotKey script.
+- Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `VersusAutoSelectMode`
+- Valid configuration options are `"HUMANS_VS_HUMANS"`, `"HUMANS_VS_ALIENS"`, or `"HUMANS_VS_HUMANS_VS_ALIENS"`
+- Testing Status: Confirmed working
+
+***
+
+## Friendly Fire Limits
+Configurable options for hosts to adjust percentages of friendly fire. The Unit to Unit multiplier controls how much damage a unit (e.g., creature, soldier, vehicle) does to a friendly unit. The Structure Non-Explosion multiplier controls how much damage is done by any damage type other than explosion to friendly structures. The Structure Explosion multiplier controls how much damage is done by just explosions to friendly structures.
+- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.05), `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65), `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.8), and `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.15)
+- Valid configuration options are decimal values between 0.0 and 1.0
+- There is also a separate config option for `FriendlyFire_Passthrough_Harvester_Damage` which accepts either true or false
+
+***
+
+## Tech Glitch
+This was an attempt to correct a game bug involving a de-sync between the server and players on the current tech tier level. This mod was found to not be helpful in the majority of cases because of the location of the de-sync. The mod assumed the de-sync was on the player side and the server simply needed to re-send what it thought was the tech tier; however, this player-oriented de-sync only occurred roughly 20% of the time. In the other 80%, the server itself had the wrong information and the `!techglitch` command did not fix the problem. This mod is deprecated because a game patch largely addressed these de-sync issues.
