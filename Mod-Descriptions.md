@@ -168,12 +168,6 @@ Can automatically change the priority of the game executable upon launch
 
 ***
 
-## Headquarterless Humans Lose
-(TODO) Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
-- Testing Status: Confirmed working
-
-***
-
 ## Logging
 The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see. The mod also adds an optional killfeed in the player's console as well as an option to capture performance data from the server at regular intervals.
 
@@ -383,6 +377,12 @@ Configurable options for hosts to adjust percentages of friendly fire.
 * `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
 * `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65) allows the given percentage of explosive damage to reach friendly structures
 * `FriendlyFire_Passthrough_Harvester_Damage` (default: true) allows all damage done to a Harvester to ignore any of the friendly fire limitations
+
+***
+
+## Headquarterless Humans Lose
+(TODO) Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
+- Testing Status: Confirmed working
 
 ***
 
