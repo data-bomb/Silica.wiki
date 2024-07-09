@@ -14,7 +14,7 @@ All of the mods in the release package require the Admin Mod (`Si_AdminMod.dll`)
 
 If a mod creates a preference then this will appear in the MelonLoader preferences file: `Silica\UserData\MelonPreferences.cfg`. Most mods will place their preferences under the Silica category. In order to have the preference appear in the preferences file the mods must be loaded and then the server must be cleanly shut down. One of the last lines you'll see in the server console when cleanly shutting down the server is: `Preferences Saved!` which means that the preferences file was updated and any missing preferences were placed in there with the default values.
 
-> [!NOTE]
+> [!IMPORTANT]
 > It is not possible to adjust preferences in the preference file when the server is running.
 > If a host needs to adjust a preference on-the-fly then there is a [command](https://github.com/data-bomb/Silica/wiki/Mod-Descriptions#admin-mod) to do that in the server console.
 
