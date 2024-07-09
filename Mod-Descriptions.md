@@ -61,11 +61,23 @@ The file is a simple text file located in `Silica\UserData\announcements.txt`. E
 * `Announcements_SecondsBetweenMessages` (default: 420) will wait the specified number of seconds before sending another chat announcement to the players
 * `Announcements_ShowAnnouncementWhenLastChatWasAnnouncement` (default: true) 
 
-## Anti-Grief (Si_AutoKickNegativeKills)
-(TODO) Notifies everyone of team-kills in public chat and automatically kicks players who go below a certain kill point threshold
-- Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `AutoKickNegativeKillsThreshold`
-- Valid configuration options are any negative number representing targeted negative kill threshold (default `-80`)
-- Testing Status: Kick functionality has not been encountered/tested at this time. Everything else tested.
+## Anti-Grief
+This provides some basic anti-grief mechanisms. Some of these interventions are simply raising awareness of the issue to everyone in chat so players can recognize and moderate their own behavior. Here are the current anti-grief mechanisms:
+* When a player team-kills another player then a chat message is sent alerting everyone of the teamkill
+* When a player accumulates too many negative kills (e.g., joining the server and killing all teammates in sight) then they are kicked or banned
+* When a player destroys a friendly structure then a chat message is sent alerting everyone of the destruction
+* When an Alien player attempts to use "T" to despawn a high-value Alien unit then this is prevented and chat is alerted to the potential malicious activity
+
+> [!NOTE]  
+> Alien units are considered high-value units when they cost 500 biotics or higher (e.g., Hunter or higher).
+
+#### Preferences
+* `Grief_NegativeKills_Threshold` (default: -125) is the lowest permitted Kills score a player can have before they are either kicked or banned
+* `Grief_NegativeKills_Penalty_Ban` (default: true), if enabled, will issue a ban for any player which reaches the threshold value
+* `Grief_IgnoreFriendlyNodesDestroyed` (default: true), if enabled, will withhold any friendly structure destruction for the Alien's Node.
+
+> [!NOTE]  
+> Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network.
 
 ## Basic Banlist
 (TODO) Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
