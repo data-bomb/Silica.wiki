@@ -309,7 +309,10 @@ This provides an option for commander and infantry players to end the game prema
 ***
 
 ## Webhooks
-This mod will relay any in-game chat to a Discord server and channel of the host's choosing. This does leverage the Steam library for sending web traffic and so if the Webhooks mod is running then it has the consequence of showing that you're "In-game (Silica)" even if it's only the dedicated server that's being launched.
+This mod will relay any in-game chat to a Discord server and channel of the host's choosing. This also allows players to grab the attention of moderators on Discord in case they need an in-game admin to join.
+
+> [!WARNING]  
+> This does leverage the Steam library for sending web traffic. As a result, starting the dedicated server will tell Steam that you're "In-game (Silica)" and make it difficult to launch the Silica client or another Steam game.
 
 #### Player Commands
 * `!report [optional: description of problem]` will tag admins in Discord that help is needed on the server and relay any problem description that was provided
