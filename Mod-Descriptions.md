@@ -317,6 +317,9 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 
 # Deprecated Mods
 
+> [!WARNING]
+> Mods which have been deprecated are not currently supported and will not be patched as the game is updated.
+
 ## Auto Teams Mode Select
 This was the very first Silica server-side C# mod. This mod chose a pre-defined versus mode (e.g., HvH, HvA, HvHvA) when the versus mode selection screen appeared. This mod was necessary because there were only listen servers when the game was first released and the server host needed to re-select the versus mode every time the map restarted or all players would become stuck, which was problematic when trying to run a listen server unattended. The mod also had an override feature where the host could hold down the spacebar key to manually select the versus mode of their choice. This mod is deprecated because the game added a voting system to select the versus mode each round.
 
