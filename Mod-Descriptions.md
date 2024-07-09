@@ -381,8 +381,9 @@ Configurable options for hosts to adjust percentages of friendly fire.
 ***
 
 ## Headquarterless Humans Lose
-(TODO) Just like the Alien team losing their last Nest, when a Human team loses their last HQ then they are eliminated from the round.
-- Testing Status: Confirmed working
+When the game was first released the Alien team would instantly lose after the last Nest was destroyed; however, Human teams would only lose after almost every structure was destroyed. This could create odd situations where the Humans have no Headquarters but can still spawn, or (worse?) the Humans have no where to spawn but still have a few players roaming the battlefield. This mod introduced parity for losing conditions by ending the game as soon as a Human team loses their last Headquarters. This was incorporated into the base game and so the need for the mod was diminished.
+
+There is still some functionality added by this mod such as alerting everyone in chat which player destroyed the last Headquarters or Queen.
 
 ***
 
