@@ -8,7 +8,8 @@ To install any MelonLoader mod, place the `.dll` file in the `Silica\Mods` direc
 
 ## Prerequisites
 
-All of the mods in the release package require the Admin Mod (`Si_AdminMod.dll`) to be installed in the `Silica\Mods` directory.
+> [!CAUTION]
+> All of the mods in the release package require the Admin Mod (`Si_AdminMod.dll`) to be installed in the `Silica\Mods` directory. Not installing Admin Mod will result in failures of the other mods.
 
 ## Adjusting Mod Preferences
 
