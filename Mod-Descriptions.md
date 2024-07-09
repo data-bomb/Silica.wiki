@@ -76,8 +76,8 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * `Grief_NegativeKills_Penalty_Ban` (default: true), if enabled, will issue a ban for any player which reaches the threshold value
 * `Grief_IgnoreFriendlyNodesDestroyed` (default: true), if enabled, will withhold any friendly structure destruction for the Alien's Node.
 
-> [!NOTE]  
-> Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network.
+> [!TIP]  
+> Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network. As such, keeping the `Grief_IgnoreFriendlyNodesDestroyed` preference enabled is encouraged.
 
 ## Basic Banlist
 (TODO) Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
