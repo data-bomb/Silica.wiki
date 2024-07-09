@@ -333,7 +333,9 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 * `GreatWorms_MaxNumber` (default: 2) will adjust the total number of Great Worms allowed on the map at a given time
 * `GreatWorms_SpawnChance` (default: 0.25) will adjust the percentage chance that a Great Worm will try and spawn when a smaller Worm is murdered
 
-# ${\textsf{\color{orange}Deprecated Mods}}$
+${\textsf{\color{orange}
+# Deprecated Mods
+}}$
 
 > [!WARNING]
 > Mods which have been deprecated are not currently supported and will not be patched as the game is updated.
