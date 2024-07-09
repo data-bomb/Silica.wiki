@@ -226,7 +226,7 @@ NarakaCity
 Allows hosts to adjust the unit limits for a dedicated server. For listen servers this isn't necessary since there is an in-game slider that allows adjusting these values.
 
 > [!CAUTION]
-> Server performance can be severely degraded if the `UnitCap` is set to 0. This is compounded on larger maps such as NarakaCity and in versus modes with the most teams (e.g., Humans vs Humans vs Aliens). Only attempt to set infinite units on top-of-the-line CPUs on performance cores.
+> Server performance can be severely degraded if the `UnitCap` is set to 0. This is compounded on larger maps such as NarakaCity and in versus modes with the most teams (e.g., Humans vs Humans vs Aliens). Only attempt to set infinite units on top-of-the-line CPUs and only leverage performance cores.
 
 #### Preferences
 `UnitCap` (default: 0) specifies the unit limits. See table below for what value to select.
