@@ -46,10 +46,17 @@ The AFK manager performs a check every 60 seconds to see if any players have not
 * `AFK_MinutesBeforeKick` (default: 7) is the number of consecutive checks that the user must be away before being deemed as AFK. Players deemed AFK are not necessarily immediately kicked (see above).
 
 ## Announcements
-(TODO) Automatically sends out pre-defined announcement text in the server chat at regular intervals.
-- Store the server's announcements in a file called `announcements.txt` in your `Silica\UserData` directory with one line per announcement
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `Announcements_SecondsBetweenMessages` (default: 420)
-- Valid configuration options are integer values greater than 0
+The server will broadcast a message from the list of announcements. Announcements are broadcast one line at a time to all players on the server. The next announcement is chosen by looking to the next line in the list of announcements.
+
+#### Announcements File
+The file is a simple text file located in `Silica\UserData\announcements.txt`. Each line of the text file corresponds to one announcement.
+
+> [!TIP]
+> The announcement lines can contain colors and other style choices using the [Unity markup system](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/StyledText.html).
+
+#### Preferences
+* `Announcements_SecondsBetweenMessages` (default: 420) will wait the specified number of seconds before sending another chat announcement to the players
+* `Announcements_ShowAnnouncementWhenLastChatWasAnnouncement` (default: true) 
 
 ## Anti-Grief (Si_AutoKickNegativeKills)
 (TODO) Notifies everyone of team-kills in public chat and automatically kicks players who go below a certain kill point threshold
