@@ -27,9 +27,23 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 - Testing Status: Mostly tested
 
 ## AFK Manager
-(TODO) Allows `!afk <player>` and `!kick <player>` admin commands to soft-disconnect clients who are then free to rejoin within the server session.
-- Future Plans: Add timers with AFK counters to track players who are not on a team
-- Testing Status: Limited testing
+The AFK manager performs a check every 60 seconds to see if any players have not joined a team. If they haven't joined a team then they fail the AFK check. After a certain number of consecutive AFK checks have failed then that player will be deemed AFK and may be kicked, depending on the host's settings.
+
+> [!IMPORTANT]  
+> Because the AFK check is rather rudimentary, players will not be deemed as being AFK until after a map switch occurs and they still have not selected a team. Movement and angle-based AFK checks are possible and may be added in the future.
+
+#### Admin Commands
+
+* `!kick<player>` will remove the current player from the game server and they are free to rejoin
+* `!afk` can be used to immediately kick all players who have been deemed AFK
+
+> [!TIP]
+> The `!afk` admin command is useful when `AFK_KickIfServerNotFull` is `false` but the admin wants to clear out room on the server to increase performance.
+
+#### Preferences
+
+* `AFK_KickIfServerNotFull` (default: false) If enabled, any AFK players are immediately kicked once they've been deemed AFK. If disabled, players who are deemed AFK are only kicked as a last resort when the server only has 2 or less free player slots available.
+* `AFK_MinutesBeforeKick` (default: 7) is the number of consecutive checks that the user must be away before being deemed as AFK. Players deemed AFK are not necessarily immediately kicked (see above).
 
 ## Announcements
 (TODO) Automatically sends out pre-defined announcement text in the server chat at regular intervals.
@@ -235,7 +249,7 @@ Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light 
 In addition to creating a vehicle repair capability, the mod also allows fine-tuning of all of the repair rates that are built into the game. The default rates are the ones that are set in the base game (as of game version 0.8.57). Each preference value is the percentage of the unit's total health that will be healed every healing cycle. The game and the mods healing cycle is set to trigger once every 5 seconds. (e.g., 1.15% is represented as 0.015). 
 
 > [!TIP]
-> While valid HealRate values range between 0.0 and 1.0; although, only smaller values (e.g., less than 2-4%) are practical to avoid units which can heal faster than they can be damaged.
+> Valid HealRate values range between 0.0 and 1.0; although, only smaller values (e.g., less than 2-4%) are practical to avoid units which can heal faster than they can be damaged.
 
 * `RepairFacility_HumanInfantry_HealRate` (default: 0.015)
 * `RepairFacility_Alien_SmallUnit_HealRate` (default: 0.02)
