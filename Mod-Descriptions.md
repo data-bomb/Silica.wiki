@@ -232,7 +232,7 @@ Creates a repair zone for Human vehicles at Light Vehicle Factories. Each Light 
 
 #### Preferences
 
-In addition to creating a vehicle repair capability, the mod also allows fine-tuning of all of the repair rates that are built into the game. The default rates are the ones that are set in the base game (as of game version 0.8.57). Each preference value is the percentage of the unit's total health that will be healed every healing cycle. The game and the mods healing cycle is set to trigger once every 5 seconds. (e.g., 1.15% is represented as 0.015). Valid values range between 0.0 and 1.0; although, only smaller values are practical to avoid nearly unkillable unit types.
+In addition to creating a vehicle repair capability, the mod also allows fine-tuning of all of the repair rates that are built into the game. The default rates are the ones that are set in the base game (as of game version 0.8.57). Each preference value is the percentage of the unit's total health that will be healed every healing cycle. The game and the mods healing cycle is set to trigger once every 5 seconds. (e.g., 1.15% is represented as 0.015). 
 * `RepairFacility_HumanInfantry_HealRate` (default: 0.015)
 * `RepairFacility_Alien_SmallUnit_HealRate` (default: 0.02)
 * `RepairFacility_Alien_MediumUnit_HealRate` (default: 0.012)
@@ -240,6 +240,9 @@ In addition to creating a vehicle repair capability, the mod also allows fine-tu
 * `RepairFacility_Alien_Queen_HealRate` (default: 0.01)
 * `RepairFacility_Alien_Structure_HealRate` (default: 0.01)
 * `RepairFacility_HumanVehicle_HealRate` (default: 0.035)
+
+> [!TIP]
+> Valid HealRate values range between 0.0 and 1.0; although, only smaller values (e.g., less than 2-4%) are practical to avoid units which can heal faster than they can be damaged.
 
 ***
 
