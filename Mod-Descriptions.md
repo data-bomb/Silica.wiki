@@ -54,6 +54,9 @@ The file is a simple text file located in `Silica\UserData\announcements.txt`. E
 > [!TIP]
 > The announcement lines can contain colors and other style choices using the [Unity markup system](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/StyledText.html).
 
+> [!NOTE]  
+> To match the markup of the mod [SAM] chat messages, refer to the lines found [here](https://github.com/data-bomb/Silica/blob/main/Si_AdminMod/HelperMethods.cs#L41-L42).
+
 #### Preferences
 * `Announcements_SecondsBetweenMessages` (default: 420) will wait the specified number of seconds before sending another chat announcement to the players
 * `Announcements_ShowAnnouncementWhenLastChatWasAnnouncement` (default: true) 
