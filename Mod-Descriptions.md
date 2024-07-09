@@ -333,14 +333,12 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 * `GreatWorms_MaxNumber` (default: 2) will adjust the total number of Great Worms allowed on the map at a given time
 * `GreatWorms_SpawnChance` (default: 0.25) will adjust the percentage chance that a Great Worm will try and spawn when a smaller Worm is murdered
 
-${\textsf{\color{orange}
 # Deprecated Mods
-}}$
 
 > [!WARNING]
 > Mods which have been deprecated are not currently supported and will not be patched as the game is updated.
 
-## ${\textsf{\color{orange}Auto Teams Mode Select}}$
+## Auto Teams Mode Select
 This was the very first Silica server-side C# mod. This mod chose a pre-defined versus mode (e.g., HvH, HvA, HvHvA) when the versus mode selection screen appeared. This mod was necessary because there were only listen servers when the game was first released and the server host needed to re-select the versus mode every time the map restarted or all players would become stuck, which was problematic when trying to run a listen server unattended. The mod also had an override feature where the host could hold down the spacebar key to manually select the versus mode of their choice. This mod is deprecated because the game added a voting system to select the versus mode each round.
 
 #### Preferences
@@ -348,7 +346,7 @@ This was the very first Silica server-side C# mod. This mod chose a pre-defined 
 
 ***
 
-## ${\textsf{\color{orange}Friendly Fire Limits}}$
+## Friendly Fire Limits
 Configurable options for hosts to adjust percentages of friendly fire.
 
 #### Preferences
@@ -360,5 +358,5 @@ Configurable options for hosts to adjust percentages of friendly fire.
 
 ***
 
-## ${\textsf{\color{orange}Tech Glitch}}$
+## Tech Glitch
 This was an attempt to correct a game bug involving a de-sync between the server and players on the current tech tier level. This mod was found to not be helpful in the majority of cases because of the location of the de-sync. The mod assumed the de-sync was on the player side and the server simply needed to re-send what it thought was the tech tier; however, this player-oriented de-sync only occurred roughly 20% of the time. In the other 80%, the server itself had the wrong information and the `!techglitch` command did not fix the problem. This mod is deprecated because a game patch largely addressed these de-sync issues.
