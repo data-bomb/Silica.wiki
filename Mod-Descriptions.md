@@ -130,7 +130,7 @@ The file format is a JSON file and each ban captures the Steam ID, name, time, a
 > When this is enabled then other kick actions on the server (such as kicks caused by the Anti-Grief mod) will result in bans rather than kicks. This should remain disabled for dedicated servers.
 
 ## Basic Team Balance
-(TODO) Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
+Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams. The maximum permissible imbalance (measured in player count difference between the most-crowded and least-crowded teams) is determined by the formula below. The formula allows a greater level of flexibility to allow more or less imbalance with the server population; however, a tip is provided to emulate a simpler balance style which only permits a constant level of imbalance across all server populations.
 
 #### Admin Commands
 * `!team [optional:<player>] <teamname>` moves a player to a specified team by name. If no playername parameter is specified then it's assumed the admin using the command should have their team switched.
