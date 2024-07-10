@@ -318,7 +318,7 @@ Can automatically change the priority of the game executable upon launch
 ***
 
 ## Logging
-The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see. The mod also adds an optional killfeed in the player's console as well as an option to capture performance data from the server at regular intervals.
+The main feature of the logging mod is to generate log files in the [Half-Life Log Standard format](https://developer.valvesoftware.com/wiki/HL_Log_Standard) and replicate the log details to the server console for the host to see. The mod also adds an optional kill feed in the player's console as well as an option to capture performance data from the server at regular intervals.
 
 #### Location of Log Files
 * Logs are stored in the `Silica\UserData\logs\` directory with filenames in the format `LyyyyMMdd.log`
@@ -351,8 +351,12 @@ If the `Logging_PerfMonitor_Enable` preference is turned on then the following i
 #### Player Console Logging Events
 If the `Logging_PlayerConsole_Enable` preference is turned on then the following events are broadcast to all players's console:
 * Round End Victory
+* Round End Draws
+* Round Starts
 * Team joins/changes
 * Player-involved kills/deaths
+* Player disconnects
+* Map Changes
 
 The following events are broadcast to only teammates' console:
 * Players killing structures
