@@ -194,9 +194,52 @@ Allows admins with Mute power to be able to control whether a player can send te
 ***
 
 ## Commander Management
-(TODO) Randomly selects a team's commander from the pool of qualified applicants when the round starts. Allows `!demote <team>` admin command as well as `!cmdrban <player>` which retains memory of players not allowed to play commander across server instances in a Json file. Prevents the same commander from being randomly chosen two consecutive rounds.
-- Bans are stored in the `Silica\UserData\commander_bans.json` file
-- Testing Status: Commanders need to push T to re-select Commamder but their spot is being reserved by the server. Additional troubleshooting needed to make it a seemless promotion to commander.
+Primarily, this changes the selection of the commander from a first-come, first-serve model to a random lottery where players can throw their hat in if they'd like to take on a commander role and the server will randomly select one name from the hat to start the round as commander for each team. It also adds administrative control over who can act as a commander and allows manual demotion of a team's current commander.
+
+> [!NOTE]  
+> In order to encourage more participation, the mod will silently remove anyone who won the commander lottery the last round from winning the commander lottery again. Effectively preventing a commander from being chosen for two consecutive rounds.
+
+> [!CAUTION]
+> Any player who throws their hat into the commander lottery system will temporarily be in freecam mode for the first ~15 seconds until the round begins. This could be abused by applicants and work-arounds are being investigated.
+
+#### Admin Commands
+
+* `!commanderban <player>` will prevent the targeted player from taking on the commander role (both from lottery and by directly picking the role)
+* `!removecommanderban <player>` will remove a player that's on the server from the commander bans file so they can freely play as a commander again
+* `!demote <team>` will find the commander for the targeted team and send them back to an Infantry role
+
+#### Player Commands
+
+* `!commander` will check if the player has thrown their hat in for the commander lottery. If they have then it removes their hat and they will play as Infantry. If they haven't then it throws their hat in so they have a chance at being selected.
+
+#### Commander Ban File Location
+
+If anyone has been banned from the commander role then the information is stored in the `Silica\UserData\commander_bans.json` file.
+
+#### Commander Ban File Format
+
+The file format is a JSON file and each ban captures the Steam ID, name, time, and any optional comments.
+
+```JSON
+[  
+  {
+    "OffenderSteamId": 76561198872740506,
+    "OffenderName": "Torva",
+    "UnixBanTime": 1685944790,
+    "Comments": "banned from playing commander by databomb"
+  },
+  {
+    ...
+  }
+]
+```
+
+#### Preferences
+* `BlockRoundStartUntilCommandersApplied` (default: true), if enabled, will reset the game start countdown timer to 25 seconds until all teams that have players on them have someone willing to step up to be the commander
+* `CmdrMgr_CommanderResponses_TeamOnly` (default: false), if enabled, will only send chat messages about who has applied for commander to teammates rather than the whole server
+
+> [!WARNING]  
+> Many players will not be on a team yet, so if `CmdrMgr_CommanderResponses_TeamOnly` is enabled then many people may never see who has applied for commander even for their own team.
 
 ***
 
