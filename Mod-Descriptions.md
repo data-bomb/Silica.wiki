@@ -256,6 +256,9 @@ The main feature of the logging mod is to generate log files in the [Half-Life L
 * `Logging_LogParserPath` (default: "") is the name of the parser file to [parse stats](https://github.com/zawedcvg/Silica/tree/main/ranked) from the `logs\` files
 * `Logging_PythonExePath` (default: "C:\\Users\\A\\Mods\\Silica\\ranked\\venv\\Scripts\\python.exe") is the path to the python.exe that the parser should use. Note that each `\` in the file path should be doubled.
 
+> [!TIP]
+> While the performance monitor logging is not resource-intensive, it's only recommended to capture data every 10 seconds to avoid unweildly csv file sizes.
+
 #### Performance Monitor
 If the `Logging_PerfMonitor_Enable` preference is turned on then the following information is logged to the `Silica\UserData\PerfMonitorData.csv` file:
 * Unix Time
@@ -287,10 +290,15 @@ This adds a basic mapcycle feature as well the rock the vote feature allowing pl
 `!map <mapname>` will immediately switch to the specified map
 
 #### Player Commands
-* `rtv` or `!rtv` or `rockthevote` or `!rockthevote` will trigger a map vote when enough people register to vote. The number of players needed to register via rtv depends on the number of players on the server. [see [plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x*0.31%29%2C+%7Bx%2C+0%2C+36%7D%5D)]
+* `rtv` or `!rtv` or `rockthevote` or `!rockthevote` will trigger a map vote when enough people register to vote. 
 * `!nominate <mapname>` will add a specified map to the map vote if enough people register to vote
 * `nextmap` will say what the next map is the mapcycle and the number of rounds left before the map change will occur
 * `currentmap` will say what the current map is
+
+#### How Many Players Needed to Rock the Vote
+The number of players needed to register via rtv depends on the number of players on the server.
+
+![image](https://github.com/data-bomb/Silica/assets/13811329/ec5d9f49-262a-413f-8ee6-1c5483a9e9e3)
 
 #### Mapcycle File
 The mapcycle file is located in `Silica\UserData\mapcycle.txt` and contains one line for each map in the mapcycle. If `mapcycle.txt` does not exist then a default mapcycle is added, which is:
