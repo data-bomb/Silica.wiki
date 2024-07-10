@@ -140,29 +140,32 @@ The file format is a JSON file and each ban captures the Steam ID, name, time, a
 * `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 75), specifies the number of seconds after the round beguns that the mod should prevent a player from switching teams
 
 #### Balance Formula
-$\[\ceil[\big]{x} \quad \ceil[\Big]{x} \quad \ceil[\bigg]{x} \quad \ceil[\Bigg]{x} \quad \ceil*[\big]{\frac{1}{2}}\]$
+$\lceil \frac{\text{Number of Players on Server}}{\text{Team Divisor Value}} + \text{Team Addend Value}  \rceil  \forall x [0,54]$
+
+> [!IMPORTANT]  
+> Team divisor values must be greater than zero to avoid exceptions. Addend values should not be negative but can be 0 or higher.
+
 #### Balancing Two-Team Games
 
-* `TeamBalance_TwoTeam_Divisor` (default: 8.0)
-* `TeamBalance_TwoTeam_Addend` (default: 1.0)
+* `TeamBalance_TwoTeam_Divisor` (default: 8.0) is the team divisor value that will be used for any game that has two active teams
+* `TeamBalance_TwoTeam_Addend` (default: 1.0) is the team addend value that will be used for a game that has two active teams
 
-![image](https://github.com/data-bomb/Silica/assets/13811329/be02f6f1-4256-4326-b4f5-59bac8d2412e)
+[Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+![image](https://github.com/data-bomb/Silica/assets/13811329/f822005e-6641-4f95-a76f-b583a5b7f050)
 
+> [!NOTE]  
+> The x-axis represents the total number of players in the server while the y-axis represents the maximum difference between the least-crowded and most-crowded team before it's deemed to be an imbalance.
 
 #### Balancing Three-Team Games
 
-* `TeamBalance_ThreeTeam_Divisor` (default: 10.0)
-* `TeamBalance_ThreeTeam_Addend` (default: 0.0)
+* `TeamBalance_ThreeTeam_Divisor` (default: 10.0) is the team divisor value that will be used for any game that has three active teams
+* `TeamBalance_ThreeTeam_Addend` (default: 0.0) is the team addend value that will be used for a game that has three active teams
 
-- Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero.
+[Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+![image](https://github.com/data-bomb/Silica/assets/13811329/89ba913e-ace1-4fe0-bfed-b7bd64dd1613)
 
-The [default two-team balance plot in WolframAlpha](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D). The x-axis represents the total number of players in the server while the y-axis represents the maximum difference between the teams before it's deemed to be an imbalance.
-
-The [default three-team balance plot in WolframAlpha](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+36%7D%5D).
-
-As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (36) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F36%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D).
-
-When the Prevent_EarlySwitching is enabled (set to true) then it will prevent switches to another team for the first seconds (the number of seconds defined by Prevent_EarlySwitching_ForSeconds).
+> [!TIP]
+> As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (36) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F54%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D).
 
 ***
 
