@@ -57,7 +57,7 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 * `Admin_PreventNonAdminCheats` (default: false), if enabled, will only tell players who are an admin whether cheats has been enabled
 
 > [!WARNING]  
-> If `Admin_PreventNonAdminCheats` is disabled then all players can execute several cheat commands, including:
+> If `Admin_PreventNonAdminCheats` is disabled then whenever cheats has been turned on by an admin then all players can execute several cheat commands locally which may persist long after cheats has been turned back off by the admin. A non-exhaustive list of possible exploitable commands are as follows:
 > ```team
 > dayscale
 > sunscale
