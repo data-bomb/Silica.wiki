@@ -150,7 +150,9 @@ $\lceil \frac{\text{Number of Players on Server}}{\text{Team Divisor Value}} + \
 * `TeamBalance_TwoTeam_Divisor` (default: 8.0) is the team divisor value that will be used for any game that has two active teams
 * `TeamBalance_TwoTeam_Addend` (default: 1.0) is the team addend value that will be used for a game that has two active teams
 
-[Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+[Two Team Balance Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+
+
 ![image](https://github.com/data-bomb/Silica/assets/13811329/f822005e-6641-4f95-a76f-b583a5b7f050)
 
 > [!NOTE]  
@@ -161,7 +163,9 @@ $\lceil \frac{\text{Number of Players on Server}}{\text{Team Divisor Value}} + \
 * `TeamBalance_ThreeTeam_Divisor` (default: 10.0) is the team divisor value that will be used for any game that has three active teams
 * `TeamBalance_ThreeTeam_Addend` (default: 0.0) is the team addend value that will be used for a game that has three active teams
 
-[Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+[Three Team Balance Plot](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F10%2B0%29%2C+%7Bx%2C+0%2C+54%7D%5D)
+
+
 ![image](https://github.com/data-bomb/Silica/assets/13811329/89ba913e-ace1-4fe0-bfed-b7bd64dd1613)
 
 > [!TIP]
