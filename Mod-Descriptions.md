@@ -33,6 +33,41 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 - Admins are stored in the `Silica\UserData\admins.json` file
 - Testing Status: Mostly tested
 
+#### Host Commands
+
+> [!NOTE]  
+> These commands must be entered using the Server Commander or similar application (`SilicaServerCommander.exe`)
+
+* `sam_say <message>` will relay a text message to the player's on the server and say that the message is from the `SERVER CONSOLE`
+* `sam_addadmin <player> <powers> <level>` will find the targeted player and assign them the admin powers and level desired
+* `sam_cvar <preference-name> [optional: new-value]` will find a current preference by its name and allow the host to see the current value or set a new value without needing to restart the server
+
+> [!TIP]
+> The cvar command must include the exact name of the preference found in `MelonPreferences.cfg` and it is case-sensitive
+
+#### Preferences
+
+* `Admin_AllowTeamChatCommands` (default: false), if enabled, will recognize commands when they're entered in the team chat. if disabled, only commands entered in all-chat will be recognized.
+* `Admin_VoteDuration_Seconds` (default: 30), is the number of seconds a vote will last before the ballot box is closed and votes are counted
+* `Admin_ReplicateCheatsForPrivateServers` (default: true), if enabled, will mask whether or not cheats has been enabled/disabled by an admin
+
+> [!IMPORTANT]  
+> On public servers (e.g., servers that are not password-protected), when an admin enables/disables cheats then all players are notified in chat of the change to ensure a level of fairness and honesty is maintained.
+
+* `Admin_PreventNonAdminCheats` (default: false), if enabled, will only tell players who are an admin whether cheats has been enabled
+
+> [!WARNING]  
+> If `Admin_PreventNonAdminCheats` is disabled then all players can execute several cheat commands, including:
+> ```team
+> dayscale
+> sunscale
+> moonscale
+> fog
+> health
+> damagegrid
+> damagedebug
+> lights```
+
 ## AFK Manager
 The AFK manager performs a check every 60 seconds to see if any players have not joined a team. If they haven't joined a team then they fail the AFK check. After a certain number of consecutive AFK checks have failed then that player will be deemed AFK and may be kicked, depending on the host's settings.
 
