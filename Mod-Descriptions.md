@@ -87,9 +87,7 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 > Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network. As such, keeping the `Grief_IgnoreFriendlyNodesDestroyed` preference enabled is encouraged.
 
 ## Basic Banlist
-(TODO) Retains memory of kicked players across server instances in a Json file. Allows admins to both ban and unban players.
-- Bans are stored in the `Silica\UserData\banned_users.json` file
-- Testing Status: Mostly tested. Kick GUI functionality has not been encountered/tested at this time. Everything else tested.
+Retains a memory of kicked players across server instances in a JSON file. Allows admins to both ban and unban players.
 
 #### Admin Commands
 
