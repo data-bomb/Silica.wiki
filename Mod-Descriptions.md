@@ -169,7 +169,7 @@ $\lceil \frac{\text{Number of Players on Server}}{\text{Team Divisor Value}} + \
 ![image](https://github.com/data-bomb/Silica/assets/13811329/89ba913e-ace1-4fe0-bfed-b7bd64dd1613)
 
 > [!TIP]
-> As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (36) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F54%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D).
+> As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (54) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F54%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D).
 
 ***
 
