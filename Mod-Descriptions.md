@@ -131,9 +131,30 @@ The file format is a JSON file and each ban captures the Steam ID, name, time, a
 
 ## Basic Team Balance
 (TODO) Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
-- Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `TeamBalance_TwoTeam_Divisor` (default: 8.0), `TeamBalance_TwoTeam_Addend` (default: 1.0), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), `TeamBalance_ThreeTeam_Addend` (default: 0.0), `TeamBalance_Prevent_EarlySwitching` (default: false), and `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 360). 
-- Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero. Valid configuration options are true/false for Prevent_EarlySwitching. Valid configuration options are any positive whole number (e.g., 300) for Prevent_EarlySwitching_For_Seconds.
-- Testing Status: Mostly tested. Configuration options are currently untested.
+
+#### Admin Commands
+* `!team [optional:<player>] <teamname>` moves a player to a specified team by name. If no playername parameter is specified then it's assumed the admin using the command should have their team switched.
+
+#### Global Preferences
+* `TeamBalance_Prevent_EarlySwitching` (default: false), if enabled, will prevent anyone from switching teams once they're on a team in the early portion of the game
+* `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 75), specifies the number of seconds after the round beguns that the mod should prevent a player from switching teams
+
+#### Balance Formula
+$\[\ceil[\big]{x} \quad \ceil[\Big]{x} \quad \ceil[\bigg]{x} \quad \ceil[\Bigg]{x} \quad \ceil*[\big]{\frac{1}{2}}\]$
+#### Balancing Two-Team Games
+
+* `TeamBalance_TwoTeam_Divisor` (default: 8.0)
+* `TeamBalance_TwoTeam_Addend` (default: 1.0)
+
+![image](https://github.com/data-bomb/Silica/assets/13811329/be02f6f1-4256-4326-b4f5-59bac8d2412e)
+
+
+#### Balancing Three-Team Games
+
+* `TeamBalance_ThreeTeam_Divisor` (default: 10.0)
+* `TeamBalance_ThreeTeam_Addend` (default: 0.0)
+
+- Valid divisor configuration options are any positive number (cannot be zero). Valid addend configuration options are any positive number (e.g., 1.5) or also zero.
 
 The [default two-team balance plot in WolframAlpha](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F8%2B1%29%2C+%7Bx%2C+0%2C+36%7D%5D). The x-axis represents the total number of players in the server while the y-axis represents the maximum difference between the teams before it's deemed to be an imbalance.
 
