@@ -66,7 +66,7 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 > health
 > damagegrid
 > damagedebug
-> lights```
+> lights
 
 ## AFK Manager
 The AFK manager performs a check every 60 seconds to see if any players have not joined a team. If they haven't joined a team then they fail the AFK check. After a certain number of consecutive AFK checks have failed then that player will be deemed AFK and may be kicked, depending on the host's settings.
