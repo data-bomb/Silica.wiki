@@ -91,6 +91,46 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 - Bans are stored in the `Silica\UserData\banned_users.json` file
 - Testing Status: Mostly tested. Kick GUI functionality has not been encountered/tested at this time. Everything else tested.
 
+#### Admin Commands
+
+* `!ban <player>` or `!kickban <player>` will kick the target player and add them to the banned users list so they will be kicked whenever they attempt to rejoin the server
+* `!banid <Steam64> <playername>` will ban an offline player based on the provided Steam64 ID as well as the player's name. 
+* `!unban <playername | Steam64>` will unban based on either a name or Steam64 ID provided
+
+> [!TIP]
+> When using the `!unban` command, the provided parameter must match exactly either the `OffenderName` or the `OffenderSteamId` of an entry found in the `banned_users.json` file or the unban will not be processed.
+
+#### Ban File Location
+
+If anyone has been banned then the information is stored in the `Silica\UserData\banned_users.json` file.
+
+> [!NOTE]  
+> The banned users file is only read once when the server is starting up. Any bans entered manually when the server is online will likely be overwritten. To add a manual ban when the server is online then use the `!banid` command.
+
+#### Ban File Format
+
+The file format is a JSON file and each ban captures the Steam ID, name, time, and any optional comments.
+
+```JSON
+[  
+  {
+    "OffenderSteamId": 76561199481137087,
+    "OffenderName": "just_emil",
+    "UnixBanTime": 1685631735,
+    "Comments": "cheat developer from Denmark"
+  },
+  {
+    ...
+  }
+]
+```
+
+#### Preferences
+* `Ban_HostKickButton_Permabans` (default: false), if enabled it will cause Listen Servers to trigger a permanent ban whenever the host clicks the Kick button from the player scoreboard screen (seen when hitting the Tab in-game).
+
+> [!WARNING]  
+> When this is enabled then other kick actions on the server (such as kicks caused by the Anti-Grief mod) will result in bans rather than kicks. This should remain disabled for dedicated servers.
+
 ## Basic Team Balance
 (TODO) Only allows players to cause so much team imbalance; otherwise, this mod will deny the player's request to switch teams if it's too disruptive to balance. The maximum permissible imbalance (measured in player count difference between teams) is determined by a formula: `Ceiling((Current Server Player Count / Balance Divisor) + Balance Addend)`. There are separate team balance divisor and addends for two and three team versus variants in the config file.
 - Generates config entries in your `Silica\UserData\MelonPreferences.cfg` file for `TeamBalance_TwoTeam_Divisor` (default: 8.0), `TeamBalance_TwoTeam_Addend` (default: 1.0), `TeamBalance_ThreeTeam_Divisor` (default: 10.0), `TeamBalance_ThreeTeam_Addend` (default: 0.0), `TeamBalance_Prevent_EarlySwitching` (default: false), and `TeamBalance_Prevent_EarlySwitching_For_Seconds` (default: 360). 
