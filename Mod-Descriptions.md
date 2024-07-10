@@ -257,7 +257,7 @@ The main feature of the logging mod is to generate log files in the [Half-Life L
 * `Logging_PythonExePath` (default: "C:\\Users\\A\\Mods\\Silica\\ranked\\venv\\Scripts\\python.exe") is the path to the python.exe that the parser should use. Note that each `\` in the file path should be doubled.
 
 > [!TIP]
-> While the performance monitor logging is not resource-intensive, it's only recommended to capture data every 10 seconds to avoid unweildly csv file sizes.
+> While the performance monitor logging is not resource-intensive, it's only recommended to capture data at most every 10 seconds to avoid unweildly CSV file sizes.
 
 #### Performance Monitor
 If the `Logging_PerfMonitor_Enable` preference is turned on then the following information is logged to the `Silica\UserData\PerfMonitorData.csv` file:
