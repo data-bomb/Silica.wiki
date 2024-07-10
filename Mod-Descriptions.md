@@ -28,10 +28,7 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 # Mod Descriptions
 
 ## Admin Mod
-(TODO) Allows host to use `!addadmin` command and extends admin methods to the game's Player class for use with other mods
-- Generates a config entry in your `Silica\UserData\MelonPreferences.cfg` file for `Admin_AllowTeamChatCommands`
-- Admins are stored in the `Silica\UserData\admins.json` file
-- Testing Status: Mostly tested
+This is the central mod that provides limited API capabilities to the other mods for registering commands and certain events such as when someone selects to be a commander or when someone sends a chat message.
 
 #### Host Commands
 
