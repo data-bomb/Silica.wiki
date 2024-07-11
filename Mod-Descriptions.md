@@ -223,6 +223,8 @@ Allows admins with Mute power to be able to control whether a player can send te
 #### Admin Commands
 * `!silence <player>` will stop the server from relaying any chat messages from the targeted player for their player session
 * `!unsilence <player>` will re-allow the targeted player to communicate to others via chat messages
+* `!mute <player>` will stop the server from relaying any voice messages from the targeted player for their player session
+* `!unmute <player>` will re-allow the targeted player to communicate to others via voice messages
 
 ***
 
