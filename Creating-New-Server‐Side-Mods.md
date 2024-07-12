@@ -38,8 +38,8 @@ Creating new server-side mods for Silica servers requires establishing the edito
 8. Navigate to your Silica game directory and copy the following files into the `include\net6.0\` directory
 ```
 MelonLoader\net6\0Harmony.dll
-MelonLoader\Il2CppAssemblies\Assembly-CSharp-firstpass.dll
-MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll
+MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll\
+MelonLoader\Il2CppAssemblies\Assembly-CSharp-firstpass.dll (v0.8.60 and earlier)
 MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll (v0.8.63 and later)
 MelonLoader\net6\Il2CppInterop.Runtime.dll
 MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
