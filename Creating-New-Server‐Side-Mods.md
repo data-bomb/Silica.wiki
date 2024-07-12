@@ -40,6 +40,7 @@ Creating new server-side mods for Silica servers requires establishing the edito
 MelonLoader\net6\0Harmony.dll
 MelonLoader\Il2CppAssemblies\Assembly-CSharp-firstpass.dll
 MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll
+MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll (v0.8.63 and later)
 MelonLoader\net6\Il2CppInterop.Runtime.dll
 MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.dll
