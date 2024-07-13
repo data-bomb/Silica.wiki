@@ -444,7 +444,10 @@ In addition to creating a vehicle repair capability, the mod also allows fine-tu
 ***
 
 ## Resources
-Provides a way to adjust the starting resources for aliens versus human-based teams. This option is made available to hosts to allow dialing in some balance to the games as balance can shift drastically during development. It also provides a non-cheat admin command to adjust resources.
+Provides several knobs for hosts to dial in for balance related to the resources.
+- Provides a way to adjust the starting resources for aliens versus human-based teams.
+- A non-cheat admin command to adjust resources for a team.
+- A way to reveal the closest resource point when the round starts for each team.
 
 #### Admin Commands
 * `!resources <amount> [optional:<teamname>]` will give (or take) the specified whole number of resources from a team. If no team is specified then the resources are given (or taken) from the admin's current team
@@ -453,8 +456,15 @@ Provides a way to adjust the starting resources for aliens versus human-based te
 > The `!resources` admin command can only be used to give up to the resource capacity of a team (e.g., the command cannot be used to provide 99999 resources to a team like the built-in cheat command does).
 
 #### Preferences
-* `Resources_Humans_StartingAmount` (default: 11000)
-* `Resources_Aliens_StartingAmount` (default: 9000)
+* `Resources_Centauri_StartingAmount` (default: 8000)
+* `Resources_Sol_StartingAmount` (default: 8000)
+* `Resources_Aliens_StartingAmount` (default: 8000)
+* `Resources_Aliens_RevealClosestAreaOnStart` (default: false)
+* `Resources_Humans_RevealClosestAreaOnStart` (default: true)
+
+> [!TIP]
+> When a RevealClosestAreaOnStart preference is set to true then the mod will search through all the resource areas that are harvestable by that team and put a starting unit on top of that to immediately reveal that location.
+![image](https://github.com/user-attachments/assets/b596f954-1efc-4d04-9436-ec74c92c2b5d)
 
 ***
 
