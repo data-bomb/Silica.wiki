@@ -47,6 +47,7 @@ This is the central mod that provides limited API capabilities to the other mods
 * `Admin_AllowTeamChatCommands` (default: false), if enabled, will recognize commands when they're entered in the team chat. if disabled, only commands entered in all-chat will be recognized.
 * `Admin_VoteDuration_Seconds` (default: 30), is the number of seconds a vote will last before the ballot box is closed and votes are counted
 * `Admin_ReplicateCheatsForPrivateServers` (default: true), if enabled, will mask whether or not cheats has been enabled/disabled by an admin
+* `Admin_EnableDebugLogging` (default: false), if enabled, will log extra messages to the Latest.log file for troubleshooting purposes
 
 > [!IMPORTANT]  
 > On public servers (e.g., servers that are not password-protected), when an admin enables/disables cheats then all players are notified in chat of the change to ensure a level of fairness and honesty is maintained.
@@ -107,6 +108,7 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * When a player accumulates too many negative kills (e.g., joining the server and killing all teammates in sight) then they are kicked or banned
 * When a player destroys a friendly structure then a chat message is sent alerting everyone of the destruction
 * When an Alien player attempts to use "T" to despawn a high-value Alien unit then this is prevented and chat is alerted to the potential malicious activity
+* When an Alien player attempts to takeover a Shrimp, it can be prevented depending on the server's preference settings.
 
 > [!NOTE]  
 > Alien units are considered high-value units when they cost 500 biotics or higher (e.g., Hunter or higher).
@@ -115,6 +117,7 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * `Grief_NegativeKills_Threshold` (default: -125) is the lowest permitted Kills score a player can have before they are either kicked or banned
 * `Grief_NegativeKills_Penalty_Ban` (default: true), if enabled, will issue a ban for any player which reaches the threshold value
 * `Grief_IgnoreFriendlyNodesDestroyed` (default: true), if enabled, will withhold any friendly structure destruction for the Alien's Node.
+* `Grief_BlockShrimpTakeOver` (default: false), if enabled, will block takeover of any shrimp by players.
 
 > [!TIP]  
 > Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network. As such, keeping the `Grief_IgnoreFriendlyNodesDestroyed` preference enabled is encouraged.
@@ -229,7 +232,7 @@ Allows admins with Mute power to be able to control whether a player can send te
 ***
 
 ## Commander Management
-Primarily, this changes the selection of the commander from a first-come, first-serve model to a random lottery where players can throw their hat in if they'd like to take on a commander role and the server will randomly select one name from the hat to start the round as commander for each team. It also adds administrative control over who can act as a commander and allows manual demotion of a team's current commander.
+Primarily, this changes the selection of the commander from a first-come, first-serve model to a random lottery where players can throw their hat in if they'd like to take on a commander role and the server will randomly select one name from the hat to start the round as commander for each team. It also adds administrative control over who can act as a commander and allows manual demotion of a team's current commander. Lastly, players have an option to trigger a mutiny against their current commander to demote them.
 
 > [!NOTE]  
 > In order to encourage more participation, the mod will silently remove anyone who won the commander lottery the last round from winning the commander lottery again. Effectively preventing a commander from being chosen for two consecutive rounds.
@@ -246,6 +249,7 @@ Primarily, this changes the selection of the commander from a first-come, first-
 #### Player Commands
 
 * `!commander` will check if the player has thrown their hat in for the commander lottery. If they have then it removes their hat and they will play as Infantry. If they haven't then it throws their hat in so they have a chance at being selected.
+* `!mutiny` will make the player a mutineer against their current commander. If enough players are mutineers then it triggers a mutiny where the commander is demoted.
 
 #### Commander Ban File Location
 
@@ -295,6 +299,16 @@ This allows the host to override the default spawn units based on the team's cur
 
 ***
 
+## Discord Status
+A plugin that provides Discord Rich Presence Status for the server.
+
+![image](https://github.com/user-attachments/assets/156875bd-7c65-4ef7-9b2d-7695bd90477f)
+
+### Installation
+This is a plugin, so place the DLL in the `Plugins\` directory rather than the Mods directory.
+
+***
+
 ## Eject Player
 Provides an admin command to remove a player from their vehicle.
 
@@ -331,8 +345,7 @@ The main feature of the logging mod is to generate log files in the [Half-Life L
 * `Logging_PlayerConsole_Enable` (default: true) will enable sending certain log events to each player's console
 * `Logging_PerfMonitor_Enable` (default: true) will enable recording performance data from the server into a CSV file
 * `Logging_PerfMonitor_LogInterval` (default: 60.0) is the number of seconds between when performance data is captured
-* `Logging_LogParserPath` (default: "") is the name of the parser file to [parse stats](https://github.com/zawedcvg/Silica/tree/main/ranked) from the `logs\` files
-* `Logging_PythonExePath` (default: "C:\\Users\\A\\Mods\\Silica\\ranked\\venv\\Scripts\\python.exe") is the path to the python.exe that the parser should use. Note that each `\` in the file path should be doubled.
+* `Logging_ParserExePath` (default: "parser.exe") is the name of the parser file to [parse stats](https://github.com/zawedcvg/Silica/tree/main/ranked) from the `logs\` files
 
 > [!TIP]
 > While the performance monitor logging is not resource-intensive, it's only recommended to capture data at most every 10 seconds to avoid unweildly CSV file sizes.
@@ -495,6 +508,14 @@ This provides an option for commander and infantry players to end the game prema
 
 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/ec5d9f49-262a-413f-8ee6-1c5483a9e9e3)
+
+***
+
+## [Updater](https://github.com/data-bomb/MelonLoader_SilicaUpdater)
+This is a plugin that will check GitHub for the latest release packages to ensure any mods that you have loaded are up-to-date every time the server is launched.
+
+### Installation
+This is a Plugin so place it in the `Plugins\` directory rather than the Mods directory.
 
 ***
 
