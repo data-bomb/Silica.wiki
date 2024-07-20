@@ -299,7 +299,7 @@ This allows the host to override the default spawn units based on the team's cur
 
 ***
 
-## Discord Status
+## [Discord Status](https://github.com/data-bomb/MelonLoader_SilicaDiscordRP)
 A plugin that provides Discord Rich Presence Status for the server.
 
 ![image](https://github.com/user-attachments/assets/156875bd-7c65-4ef7-9b2d-7695bd90477f)
