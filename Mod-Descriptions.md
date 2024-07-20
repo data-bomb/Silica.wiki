@@ -514,6 +514,8 @@ This provides an option for commander and infantry players to end the game prema
 ## [Updater](https://github.com/data-bomb/MelonLoader_SilicaUpdater)
 This is a plugin that will check GitHub for the latest release packages to ensure any mods that you have loaded are up-to-date every time the server is launched.
 
+![image](https://github.com/user-attachments/assets/df5739f7-173d-42fb-acde-d6e32747b1d2)
+
 ### Installation
 This is a Plugin so place it in the `Plugins\` directory rather than the Mods directory.
 
