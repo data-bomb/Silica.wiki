@@ -39,8 +39,7 @@ Creating new server-side mods for Silica servers requires establishing the edito
 ```
 MelonLoader\net6\0Harmony.dll
 MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll\
-MelonLoader\Il2CppAssemblies\Assembly-CSharp-firstpass.dll (v0.8.60 and earlier)
-MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll (v0.8.63 and later)
+MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll
 MelonLoader\net6\Il2CppInterop.Runtime.dll
 MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.dll
@@ -56,8 +55,7 @@ MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 14. Navigate to your Silica Dedicated Server directory and copy the following files into the `include\netstandard2.1\` directory
 ```
 MelonLoader\net35\0Harmony.dll
-Silica_Data\Managed\Assembly-CSharp-firstpass.dll (v0.8.60 and earlier)
-Silica_Data\Managed\com.rlabrecque.steamworks.net.dll (v0.8.63 and later)
+Silica_Data\Managed\com.rlabrecque.steamworks.net.dll
 Silica_Data\Managed\Assembly-CSharp.dll
 MelonLoader\net35\MelonLoader.dll
 Silica_Data\Managed\UnityEngine.dll
