@@ -411,6 +411,7 @@ NarakaCity
 #### Preferences
 * `Mapcycle_RoundsBeforeMapChange` (default: 2) is the number of rounds that are played on the currentmap before an automatic mapchange to the nextmap in the mapcycle
 * `Mapcycle_DelayBeforeEndgameMapChange_Seconds` (default: 9) is the number of seconds to wait before switching to the nextmap in the mapcycle after the `Mapcycle_RoundsBeforeMapChange`'th round ends
+* `Mapcycle_RockTheVote_PercentNeeded` (default: 0.31) is the percentage of the current players on the server that are needed to trigger a rock the vote event
 
 ***
 
@@ -508,6 +509,18 @@ This provides an option for commander and infantry players to end the game prema
 
 
 ![image](https://github.com/data-bomb/Silica/assets/13811329/ec5d9f49-262a-413f-8ee6-1c5483a9e9e3)
+
+***
+
+## Time Of Day
+This opens up some configurability for the time of the day. In addition, at the beginning of each round (before the vote completes to set the time and versus mode) the time will be set to the local time of the server.
+
+#### Admin Commands
+* `!time [optional: time value (0.0 - 23.99)]` will give the current time (if no argument is provided) or set the server to the specified time of the day. (e.g., 23.50 would set the time to 11:30PM.)
+
+#### Preferences
+* `TimeOfDay_DayLight_Ratio` (default: 0.75) is the ratio of day to night. A value of 0.50 will result in an even amount of playtime for the day and night.
+* `TimeOfDay_LengthOfDay_InRealMinutes` (default: 120) is the number of minutes that it takes for a complete transition of one game day.
 
 ***
 
