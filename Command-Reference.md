@@ -6,14 +6,14 @@ There are several different ways to execute a mod command.
 ## In-game Chat
 Mod admins in the game can execute mod admin commands by either prefixing them with `!` or `/`. Admin commands prefixed with a `/` will not display the command the admin used to all palyers while the other prefixes show the command to all players.
 
-For example, if an admin (with the Kick power) types `!kick Toasted` in chat then the following would be displayed:
+For example, if an admin (with the Kick power) wants to kick a player named `Toasted Marshmallow` types `!kick Toasted` or `!kick Marsh` in chat then the following would be displayed:
 
 `Admin: !kick Toasted`
-`Server: Admin kicked Toasted`
+`Server: Admin kicked Toasted Marshmallow`
 
-But if an admin types `/kick Toasted` in chat then only the following would be displayed:
+But if an admin types `/kick mallow` in chat then only the following would be displayed:
 
-`Server: Admin kicked Toasted`
+`Server: Admin kicked Toasted Marshmallow`
 
 ## Server Console
 From the server console the host can use any mod admin command prefixed by `sam_`. For example, `sam_silence Toasted` will prevent the player named Toasted from having any of their chat messages displayed to anyone else.
