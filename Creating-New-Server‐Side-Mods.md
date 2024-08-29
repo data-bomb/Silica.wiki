@@ -13,7 +13,9 @@ Creating new server-side mods for Silica servers requires establishing the edito
 ***
 
 ## macOS Development Environment
-1. Install [VSCode](https://code.visualstudio.com/docs?dv=osx) or [VSCodium](https://github.com/VSCodium/vscodium/releases) (Search Release Assets for ".dmg")
+1. Install [VSCode](https://code.visualstudio.com/docs?dv=osx) or [VSCodium](https://github.com/VSCodium/vscodium/releases)
+> [!TIP]
+> For VSCodium, click to show all release assets to reveal the .dmg files for macOS
 2. Install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/sdk-for-vs-code?initial-os=macos)
 3. Download the [Mod Template](https://github.com/data-bomb/Silica/raw/main/Silica%20MelonLoader%20Mod.zip)
 4. Unzip the Mod Template and open `Si_HelloWorld.cs` in the editor
