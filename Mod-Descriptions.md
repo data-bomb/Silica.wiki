@@ -564,7 +564,6 @@ This mod primarily introduces a bounty program for the death of a Great Worm. If
 
 #### Worm Bounty Preferences
 * `GreatWorms_Bounty_BaseAmount` (default: 500) will provide the base amount of resources that is guaranteed for the worm bounty
-* `GreatWorms_Bounty_Bonus_NonExplosion` (default: 500) will provide an additional amount if the Great Worm perishes from any non-explosive methods
 * `GreatWorms_Bounty_Bonus_RandomMax` (default: 750) will provide a random aspect to the bounty which will award anywhere from 0 up to the RandomMax (in increments of 10).
 
 #### Worm Gameplay Preferences
