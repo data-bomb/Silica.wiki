@@ -39,5 +39,6 @@ From the server console the host can use any mod admin command prefixed by `sam_
 | Resources | Admins with Cheat | `!resources <amount> [teamname]` |
 | Spawn Configs | Admins with Cheat | `!spawn <name>`, `!undospawn`, `!saveconfig <name>`, `!loadconfig <name>`, `!addconfig <name>`|
 | Surrender | All players | `!surrender` |
+| Time of Day | Admins with Cheat | `!time <0.0 - 23.9>` |
 | Webhooks | All players | `!report <optional: issue>` |
 | Worm Bounty | Admins with Slay | `!devour <playername` |
