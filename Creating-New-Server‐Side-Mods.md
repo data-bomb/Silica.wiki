@@ -38,14 +38,17 @@ Creating new server-side mods for Silica servers requires establishing the edito
 6. Install MelonLoader: Follow Step 2 through Step 7 of the [Listen Server Setup Instructions](https://github.com/data-bomb/Silica/tree/main?tab=readme-ov-file#listen-server-setup-instructions)
 7. Launch Silica and wait for the game to reach the Main Menu then exit
 8. Navigate to your Silica game directory and copy the following files into the `include\net6.0\` directory
+
+> [!NOTE]
+> For game versions v0.8.122 or later substitute the `Il2CppSilicaCore.dll` file for the `Assembly-CSharp.dll` file.
 ```
 MelonLoader\net6\0Harmony.dll
-MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll\
-MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll
 MelonLoader\net6\Il2CppInterop.Runtime.dll
+MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll
+MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll
 MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
-MelonLoader\Il2CppAssemblies\UnityEngine.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.InputLegacyModule.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 ```
@@ -55,13 +58,16 @@ MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 12. Download the [launch.bat](https://raw.githubusercontent.com/data-bomb/Silica/main/launch.bat) script and place it into the root of the Silica Dedicated Server directory
 13. Double-click `launch.bat` and wait for the server to completely initialize before exiting
 14. Navigate to your Silica Dedicated Server directory and copy the following files into the `include\netstandard2.1\` directory
+
+> [!NOTE]
+> For game versions v0.8.122 or later substitute the `SilicaCore.dll` file for the `Assembly-CSharp.dll` file.
 ```
 MelonLoader\net35\0Harmony.dll
+MelonLoader\net35\MelonLoader.dll
 Silica_Data\Managed\com.rlabrecque.steamworks.net.dll
 Silica_Data\Managed\Assembly-CSharp.dll
-MelonLoader\net35\MelonLoader.dll
-Silica_Data\Managed\UnityEngine.dll
 Silica_Data\Managed\UnityEngine.CoreModule.dll
+Silica_Data\Managed\UnityEngine.dll
 Silica_Data\Managed\UnityEngine.InputLegacyModule.dll
 Silica_Data\Managed\UnityEngine.PhysicsModule.dll
 ```
