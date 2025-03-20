@@ -40,12 +40,10 @@ Creating new server-side mods for Silica servers requires establishing the edito
 8. Launch Silica and wait for the game to reach the Main Menu then exit
 9. Navigate to your Silica game directory and copy the following files into the `include\net6.0\` directory
 
-> [!NOTE]
-> For game versions v0.8.122 or later substitute the `Il2CppSilicaCore.dll` file for the `Assembly-CSharp.dll` file.
 ```
 MelonLoader\net6\0Harmony.dll
 MelonLoader\net6\Il2CppInterop.Runtime.dll
-MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll
+MelonLoader\Il2CppAssemblies\Il2CppSilicaCore.dll
 MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll
 MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll
@@ -60,13 +58,11 @@ MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
 14. Double-click `launch.bat` and wait for the server to completely initialize before exiting
 15. Navigate to your Silica Dedicated Server directory and copy the following files into the `include\netstandard2.1\` directory
 
-> [!NOTE]
-> For game versions v0.8.122 or later substitute the `SilicaCore.dll` file for the `Assembly-CSharp.dll` file.
 ```
 MelonLoader\net35\0Harmony.dll
 MelonLoader\net35\MelonLoader.dll
 Silica_Data\Managed\com.rlabrecque.steamworks.net.dll
-Silica_Data\Managed\Assembly-CSharp.dll
+Silica_Data\Managed\SilicaCore.dll
 Silica_Data\Managed\UnityEngine.CoreModule.dll
 Silica_Data\Managed\UnityEngine.dll
 Silica_Data\Managed\UnityEngine.InputLegacyModule.dll
