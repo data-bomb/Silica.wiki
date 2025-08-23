@@ -55,34 +55,34 @@ The game has 2 admin levels that players can have when they join the server: Roo
 # Powers
 
 In order to be considered an Admin by `IsAdmin` then an admin needs to have at least one Power that is a `Yes` in the `Considered As Admin` column.
-| Power  | Letter Code | Considered As Admin |
-| ------------- | ------------- | ------------- |
-| Slot Reservation  | a  | No  |
-| Create Votes | b  | No   |
-| Kick | c  | Yes  |
-| Ban | d  | Yes  |
-| Unban | e  | Yes  |
-| Punishments | f  | Yes  |
-| Change Map | g  | Yes   |
-| Toggle Cheats | h  | Yes   |
-| Commander | i  | Yes   |
-| Skip Checks | j | No |
-| Restart Round | k  | Yes   |
-| Vehicles | l  | Yes    |
-| Mute Temp | m | Yes   |
-| Mute Forever | n  | Yes   |
-| Admin Generic | o  | Yes    |
-| Team Management | p  | Yes   |
-| Custom 1 | q | No |
-| Custom 2 | r | No   |
-| Custom 3 | s | No  |
-| Custom 4 | t | No  |
-| Reserved 1 | u | Yes    |
-| Reserved 2 | v | Yes    |
-| Reserved 3 | w | Yes    |
-| Reserved 4 | x | Yes   |
-| Remote Console | y | Yes    |
-| Root | z | Yes    |
+| Power  | Letter Code | Considered As Admin | Default Grants for Game Admins | Default Grants for Game Root Admins |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Slot Reservation  | a  | No  | | |
+| Create Votes | b  | No   | | |
+| Kick | c  | Yes  | X | X |
+| Ban | d  | Yes  | X | X |
+| Unban | e  | Yes  | | X |
+| Punishments | f  | Yes  | X | X |
+| Change Map | g  | Yes   | X | X |
+| Toggle Cheats | h  | Yes   | | X |
+| Commander | i  | Yes   | X |  X|
+| Skip Checks | j | No | | |
+| Restart Round | k  | Yes   | X | X |
+| Vehicles | l  | Yes    | X | X |
+| Mute Temp | m | Yes   | X | X |
+| Mute Forever | n  | Yes   | | X |
+| Admin Generic | o  | Yes    | X | X  |
+| Team Management | p  | Yes   | X  | X |
+| Custom 1 | q | No | | |
+| Custom 2 | r | No   | | |
+| Custom 3 | s | No  | | |
+| Custom 4 | t | No  | | |
+| Reserved 1 | u | Yes    | | |
+| Reserved 2 | v | Yes    | | |
+| Reserved 3 | w | Yes    | | |
+| Reserved 4 | x | Yes   | | |
+| Remote Console | y | Yes    | | X |
+| Root | z | Yes    | |  X |
 
 ***
 
