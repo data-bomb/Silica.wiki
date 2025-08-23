@@ -60,7 +60,7 @@ In order to be considered an Admin by `IsAdmin` then an admin needs to have at l
 | Slot Reservation  | a  | No  | | |
 | Create Votes | b  | No   | | |
 | Kick | c  | Yes  | X | X |
-| Ban | d  | Yes  | X | X |
+| Ban | d  | Yes  |  | X |
 | Unban | e  | Yes  | | X |
 | Punishments | f  | Yes  | X | X |
 | Change Map | g  | Yes   | X | X |
