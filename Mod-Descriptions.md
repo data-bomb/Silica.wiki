@@ -464,6 +464,7 @@ Provides several knobs for hosts to dial in for balance related to the resources
 - Provides a way to adjust the starting resources for aliens versus human-based teams.
 - A non-cheat admin command to adjust resources for a team.
 - A way to reveal the closest resource point when the round starts for each team.
+- Provides partial refunds for structure costs when a commander clicks the Destroy button on a structure (can be disabled via preferences)
 
 #### Admin Commands
 * `!resources <amount> [optional:<teamname>]` will give (or take) the specified whole number of resources from a team. If no team is specified then the resources are given (or taken) from the admin's current team
@@ -477,6 +478,7 @@ Provides several knobs for hosts to dial in for balance related to the resources
 * `Resources_Aliens_StartingAmount` (default: 8000)
 * `Resources_Aliens_RevealClosestAreaOnStart` (default: false)
 * `Resources_Humans_RevealClosestAreaOnStart` (default: true)
+* `Resources_AllowStructureRefunds` (default: true)
 
 > [!TIP]
 > When a RevealClosestAreaOnStart preference is set to true then the mod will search through all the resource areas that are harvestable by that team and put a starting unit on top of that to immediately reveal that location.
