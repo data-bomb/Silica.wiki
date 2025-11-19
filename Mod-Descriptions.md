@@ -108,7 +108,8 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * When a player accumulates too many negative kills (e.g., joining the server and killing all teammates in sight) then they are kicked or banned
 * When a player destroys a friendly structure then a chat message is sent alerting everyone of the destruction
 * When an Alien player attempts to use "T" to despawn a high-value Alien unit then this is prevented and chat is alerted to the potential malicious activity
-* When an Alien player attempts to takeover a Shrimp, it can be prevented depending on the server's preference settings.
+* When an Alien player attempts to takeover a Shrimp it is blocked, it can be bypassed depending on the server's preference settings.
+* When a Commander attempts to destroy/sell the last Barracks or Lesser Spawn then it is blocked, it can be bypassed depending on the server's preference settings.
 
 > [!NOTE]  
 > Alien units are considered high-value units when they cost 500 biotics or higher (e.g., Hunter or higher).
@@ -118,6 +119,7 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * `Grief_NegativeKills_Penalty_Ban` (default: true), if enabled, will issue a ban for any player which reaches the threshold value
 * `Grief_IgnoreFriendlyNodesDestroyed` (default: true), if enabled, will withhold any friendly structure destruction for the Alien's Node.
 * `Grief_BlockShrimpTakeOver` (default: false), if enabled, will block takeover of any shrimp by players.
+* `Grief_BlockRemoveLastSpawn` (default: true), if enabled, will block commanders from destroying the last Barracks/Lesser Spawning Cyst
 
 > [!TIP]  
 > Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network. As such, keeping the `Grief_IgnoreFriendlyNodesDestroyed` preference enabled is encouraged.
