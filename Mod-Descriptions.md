@@ -488,7 +488,7 @@ Provides several knobs for hosts to dial in for balance related to the resources
 <img width="478" height="242" alt="image" src="https://github.com/user-attachments/assets/325dae33-1338-4fea-94a0-4632ba29e1ca" />
 
 > [!NOTE]  
-> The x-axis represents the HP percentage of the structure being sold. The y-axis represents the refund amount that is calculated (this percentage is multiplied by the original resource cost for that structure). If a structure us nearly undamaged (i.e., above 96.875% of its total HP) then the refund rate is a flat 87.5% of whatever that structure's original cost was. If it was damaged, the gentler curve is used from 96.875% to the maximum passive repair threshold for that structure. Below the maximum passive repair threshold then the steeper curve is used. Structures below ~18% HP would not receive any refund.
+> The x-axis represents the HP percentage of the structure being sold. The y-axis represents the refund amount that is calculated (this percentage is multiplied by the original resource cost for that structure). If a structure is nearly undamaged (i.e., above 96.875% of its total HP) then the refund rate is a flat 87.5% of whatever that structure's original cost was. If it was damaged, the gentler curve is used from 96.875% to the maximum passive repair threshold for that structure. Below the maximum passive repair threshold then the steeper curve is used. Structures below ~18% HP would not receive any refund.
 
 #### Admin Commands
 * `!resources <amount> [optional:<teamname>]` will give (or take) the specified whole number of resources from a team. If no team is specified then the resources are given (or taken) from the admin's current team
