@@ -220,6 +220,23 @@ This allows the host to change the location of where player's respawn to. Curren
 * `BetterSpawns_Aliens_SetReselectSpawns` (default: true), is triggered whenever an Alien player uses 'T' to respawn, and (if enabled) this will find a random Lesser Spawn
 * `BetterSpawns_Aliens_SetInitialSpawns` (default: true), is triggered whenever an Alien player respawns, and (if enabled) this doesn't do anything yet. eventually I want to make a smarter algo to find Lesser Spawns closer to Greater+ Spawns so Alien players can get back into the fight quicker
 
+## Build Limits
+Allows servers to specify fine-grained limitations on the number of structures a team can build.
+
+#### Preferences
+* `BuildLimits_EnforceLimitsOnAI` (default: true), makes AI commanders follow the same build limit restrictions as a player-controlled commander
+* `BuildLimits_Bases` (default: -1), specifies the maximum number of bases (HQ, Nest) each team can build. (-1 = unlimitted)
+* `BuildLimits_Turrets` (default: 20), specifies the maximum number of defensive structures (Turrets, Spires, Radar Stations) each team can build. (-1 = unlimitted)
+* `BuildLimits_Research` (default -1), specifies the maximum number of research structures (Quantum Cortex, Research Facility) each team can build. (-1 = unlimitted)
+* `BuildLimits_Nodes` (default: -1), specifies the maximum number of Nodes the Alien team can build. (-1 = unlimitted)
+* `BuildLimits_Silos` (default: -1), specifies the maximum number of Silos a Human team can build. (-1 = unlimited)
+* `BuildLimits_Deposits` (default: -1), specifies the maximum number of resource deposit structures (Refinery, BioCache) each team can build. (-1 = unlimitted)
+* `BuildLimits_Production_Level1` (default: -1), specifies the maximum number of Level 1 production structures (Barracks, Lesser Spawning Cyst) each team can build. (-1 = unlimitted)
+* `BuildLimits_Production_Level2` (default: -1), specifies the maximum number of Level 2 production structures (Light Vehicle Factory, Greater Spawning Cyst) each team can build. (-1 = unlimitted)
+* `BuildLimits_Production_Level3` (default: -1), specifies the maximum number of Level 3 production structures (Heavy Vehicle Factory, Grand Spawning Cyst) each team can build. (-1 = unlimitted)
+* `BuildLimits_Production_Level4` (default: -1), specifies the maximum number of Level 4 production structures (Ultra Heavy Vehicle Factory, Colossal Spawning Cyst) each team can build. (-1 = unlimitted)
+* `BuildLimits_Production_Level5` (default: -1), specifies the maximum number of Level 5 production structures (Air Factory) each team can build. (-1 = unlimitted)
+
 ***
 
 ## Chat Silence
