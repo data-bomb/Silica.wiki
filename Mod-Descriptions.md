@@ -572,6 +572,20 @@ This mod will relay any in-game chat to a Discord server and channel of the host
 > [!WARNING]  
 > This does leverage the Steam library for sending web traffic. As a result, starting the dedicated server will tell Steam that you're "In-game (Silica)" and make it difficult to launch the Silica client or another Steam game.
 
+There is one mandatory external configuration step and two optional.
+(Mandatory)
+Step 1. Create a Webhooks URL for the Discord channel you want to receive the in-game chat messages.
+(https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+Right-click a Discord channel and select Edit Channel
+Select Integrations then Webhooks
+<img width="1109" height="243" alt="image" src="https://github.com/user-attachments/assets/bcd1f1f2-7bb7-4e57-acd4-ae59c64e360a" />
+Create New Webhook
+Select the Webhook and use the Copy Webhook URL to place this in the server settings (`Webhooks_URL`)
+
+(Optional)
+Step 2. Create a Steam API key
+Step 3. Find a Role ID for an admin group on the Discord server
+
 #### Player Commands
 * `!report [optional: description of problem]` will tag admins in Discord that help is needed on the server and relay any problem description that was provided
 
@@ -581,7 +595,7 @@ This mod will relay any in-game chat to a Discord server and channel of the host
 * `Webhooks_URL` (default: <blank>) is the URL that the game will relay messages to. The host must [must generate the Webhooks URL](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for their desired Discord server and channel. This URL should be kept private.
 * `Webhooks_Server_Shortname` (default: "Server") will be the name of the sender for any Discord messages
 * `Webhooks_Report_To_Role` (default: <blank>) is the [Discord server Role ID](https://www.itgeared.com/how-to-get-role-id-on-discord/#method-2-using-developer-mode) that should be tagged whenever a player issues a `!report` command.
-* `Webhooks_Steam_API_Key` (default: <blank>) is the [API key provided by Steam](https://steamcommunity.com/dev) to interface with Steam to grab a player's avatar. This API key should be kept private.
+* `Webhooks_Steam_API_Key` (default: <blank>) is the [API key provided by Steam](https://steamcommunity.com/dev/apikey) to interface with Steam to grab a player's avatar. This API key should be kept private.
 * `Webhooks_Server_Avatar_URL` (default: "https://cdn.discordapp.com/icons/824561906277810187/d2f40915db72206f36abb46975655434.webp") is the URL of the avatar to show for any Discord messages sent from the server.
 * `Webhooks_Default_Avatar_URL` (default: "https://cdn.discordapp.com/icons/663449315876012052/9e482a81d84ee8e750d07c8dbe5b78e4.webp") is the URL of the avatar to show for any Discord messages relayed from a player. If the Steam API key is valid then this will only appear for the first stream of messages and then get replaced with their Steam avatar.
 
