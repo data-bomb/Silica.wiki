@@ -225,17 +225,26 @@ Allows servers to specify fine-grained limitations on the number of structures a
 
 #### Preferences
 * `BuildLimits_EnforceLimitsOnAI` (default: true), makes AI commanders follow the same build limit restrictions as a player-controlled commander
-* `BuildLimits_Bases` (default: -1), specifies the maximum number of bases (HQ, Nest) each team can build. (-1 = unlimitted)
-* `BuildLimits_Turrets` (default: 20), specifies the maximum number of defensive structures (Turrets, Spires, Radar Stations) each team can build. (-1 = unlimitted)
-* `BuildLimits_Research` (default -1), specifies the maximum number of research structures (Quantum Cortex, Research Facility) each team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Bases` (default: -1), specifies the maximum number of bases (HQ) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Bases` (default: -1), specifies the maximum number of bases (Nest) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Turrets` (default: 15), specifies the maximum number of defensive structures (Turrets, Radar Stations) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Turrets` (default: 25), specifies the maximum number of defensive structures (Spires) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Research` (default -1), specifies the maximum number of research structures (Research Facility) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Research` (default -1), specifies the maximum number of research structures (Quantum Cortex) each alien team can build. (-1 = unlimitted)
 * `BuildLimits_Nodes` (default: -1), specifies the maximum number of Nodes the Alien team can build. (-1 = unlimitted)
 * `BuildLimits_Silos` (default: -1), specifies the maximum number of Silos a Human team can build. (-1 = unlimited)
-* `BuildLimits_Deposits` (default: -1), specifies the maximum number of resource deposit structures (Refinery, BioCache) each team can build. (-1 = unlimitted)
-* `BuildLimits_Production_Level1` (default: -1), specifies the maximum number of Level 1 production structures (Barracks, Lesser Spawning Cyst) each team can build. (-1 = unlimitted)
-* `BuildLimits_Production_Level2` (default: -1), specifies the maximum number of Level 2 production structures (Light Vehicle Factory, Greater Spawning Cyst) each team can build. (-1 = unlimitted)
-* `BuildLimits_Production_Level3` (default: -1), specifies the maximum number of Level 3 production structures (Heavy Vehicle Factory, Grand Spawning Cyst) each team can build. (-1 = unlimitted)
-* `BuildLimits_Production_Level4` (default: -1), specifies the maximum number of Level 4 production structures (Ultra Heavy Vehicle Factory, Colossal Spawning Cyst) each team can build. (-1 = unlimitted)
-* `BuildLimits_Production_Level5` (default: -1), specifies the maximum number of Level 5 production structures (Air Factory) each team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Deposits` (default: -1), specifies the maximum number of resource deposit structures (Refinery) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Deposits` (default: -1), specifies the maximum number of resource deposit structures (BioCache) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Production_L1` (default: -1), specifies the maximum number of Level 1 production structures (Barracks) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Production_L1` (default: -1), specifies the maximum number of Level 1 production structures (Lesser Spawning Cyst) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Production_L2` (default: -1), specifies the maximum number of Level 2 production structures (Light Vehicle Factory) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Production_L2` (default: -1), specifies the maximum number of Level 2 production structures (Greater Spawning Cyst) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Production_L3` (default: -1), specifies the maximum number of Level 3 production structures (Heavy Vehicle Factory) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Production_L3` (default: -1), specifies the maximum number of Level 3 production structures (Grand Spawning Cyst) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Production_L4` (default: -1), specifies the maximum number of Level 4 production structures (Ultra Heavy Vehicle Factory) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Production_L4` (default: -1), specifies the maximum number of Level 4 production structures (Colossal Spawning Cyst) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_Production_L5` (default: -1), specifies the maximum number of Level 5 production structures (Air Factory) each human team can build. (-1 = unlimitted)
+* `BuildLimits_Aliens_Production_L5` (default: -1), specifies the maximum number of Level 5 production structures (undefined) each alien team can build. (-1 = unlimitted)
 
 ***
 
