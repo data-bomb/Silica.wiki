@@ -50,6 +50,7 @@ MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.InputLegacyModule.dll
 MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll
+MelonLoader\Il2CppAssemblies\UnityEngine.TerrainModule.dll
 ```
 10. Create an `include\netstandard2.1\` directory
 11. Download the [Silica Dedicated Server](https://store.steampowered.com/app/2738040/) tool from Steam
@@ -67,6 +68,7 @@ Silica_Data\Managed\UnityEngine.CoreModule.dll
 Silica_Data\Managed\UnityEngine.dll
 Silica_Data\Managed\UnityEngine.InputLegacyModule.dll
 Silica_Data\Managed\UnityEngine.PhysicsModule.dll
+Silica_Data\Managed\UnityEngine.TerrainModule.dll
 ```
 
 ***
