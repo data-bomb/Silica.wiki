@@ -337,6 +337,20 @@ This is a plugin, so place the DLL in the `Plugins\` directory rather than the M
 
 ***
 
+## Early Encounters
+Drops "loot" crates at random map coordinates at the start of each round.
+
+<img width="1034" height="909" alt="image" src="https://github.com/user-attachments/assets/a11ac761-a74d-4105-9e83-a6862279ff74" />
+
+#### Preferences
+* `EarlyEncounter_CratesPerTeam` (default: 8) will randomly drop this many crates on the map each round for each active team
+* `EarlyEncounter_TeamResourceEventChance` (default: 100) will control the probability of getting the Team Resource Event (rewards 300 resources to the team)
+* `EarlyEncounter_FriendlyUnitEventChance` (default: 100) will control the probability of getting the Friendly Unit Event (rewards a friendly starting unit near the crate)
+* `EarlyEncounter_EnemyWormEventChance` (default: 100) will control the probability of getting the Enemey Worm Event (spawns a small worm near the crate)
+* `EarlyEncounter_EnemyUnitEventChance` (default: 100) will control the probability of getting the Enemy Unit Event (spawns two enemy heavy infantry near the crate)
+
+***
+
 ## Eject Player
 Provides an admin command to remove a player from their vehicle.
 
