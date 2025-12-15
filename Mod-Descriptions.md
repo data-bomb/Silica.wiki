@@ -338,7 +338,7 @@ This is a plugin, so place the DLL in the `Plugins\` directory rather than the M
 ***
 
 ## Early Encounters
-Drops "loot" crates at random map coordinates at the start of each round.
+Drops "loot" crates at random map coordinates at the start of each round. When a player-controlled unit opens the crate doors then it triggers a random event (and de-spawns the crate).
 
 <img width="1034" height="909" alt="image" src="https://github.com/user-attachments/assets/a11ac761-a74d-4105-9e83-a6862279ff74" />
 
