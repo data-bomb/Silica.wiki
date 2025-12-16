@@ -25,6 +25,19 @@ If a mod creates a preference then this will appear in the MelonLoader preferenc
 > It is not possible to adjust preferences in the preference file when the server is running.
 > If a host needs to adjust a preference on-the-fly then there is a [command](https://github.com/data-bomb/Silica/wiki/Mod-Descriptions#admin-mod) to do that in the server console.
 
+### Map Preference Overrides
+
+An override will bypass the original values of MelonPreferences in the MelonPreference.cfg file. To create a map-specific override, create a cfg file in the `Silica\UserData\cfg\maps\` directory with the name of the map, such as `RiftBasin.cfg`. This .cfg file should only contain the subset of preferences from MelonPreferences you desire to override for this map. The preferences will be updated as soon as the map is loaded.
+
+### Gametype Preference Overrides
+
+To create a gametype-specific override, create a cfg file in the `Silica\UserData\cfg\gametype\` directory with the name of the gametype, such as `HUMANS_VS_HUMANS_VS_ALIENS.cfg`. The preferences will be updated as soon as a round starts with the specified gametype. Valid gametypes include:
+
+- HUMANS_VS_HUMANS_VS_ALIENS
+- HUMANS_VS_HUMANS
+- HUMANS_VS_ALIENS
+- HUMANS2_VS_ALIENS
+
 # Mod Descriptions
 
 ## Admin Mod
