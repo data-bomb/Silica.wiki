@@ -123,16 +123,22 @@ This provides some basic anti-grief mechanisms. Some of these interventions are 
 * When an Alien player attempts to use "T" to despawn a high-value Alien unit then this is prevented and chat is alerted to the potential malicious activity
 * When an Alien player attempts to takeover a Shrimp it is blocked, it can be bypassed depending on the server's preference settings.
 * When a Commander attempts to destroy/sell the last Barracks or Lesser Spawn then it is blocked, it can be bypassed depending on the server's preference settings.
+* When a player attempts to add a Shrimp, Harvester, or Queen to their FPS Command Group then it is blocked. This setting can be bypassed based on the server's preference settings.
 
 > [!NOTE]  
 > Alien units are considered high-value units when they cost 500 biotics or higher (e.g., Hunter or higher).
 
 #### Preferences
 * `Grief_NegativeKills_Threshold` (default: -125) is the lowest permitted Kills score a player can have before they are either kicked or banned
-* `Grief_NegativeKills_Penalty_Ban` (default: true), if enabled, will issue a ban for any player which reaches the threshold value
-* `Grief_IgnoreFriendlyNodesDestroyed` (default: true), if enabled, will withhold any friendly structure destruction for the Alien's Node.
-* `Grief_BlockShrimpTakeOver` (default: false), if enabled, will block takeover of any shrimp by players.
-* `Grief_BlockRemoveLastSpawn` (default: true), if enabled, will block commanders from destroying the last Barracks/Lesser Spawning Cyst
+* `Grief_NegativeKills_Penalty_Ban` (default: true), will issue a ban for any player which reaches the threshold value
+* `Grief_IgnoreFriendlyNodesDestroyed` (default: true), will withhold any friendly structure destruction for the Alien's Node
+* `Grief_BlockShrimpTakeOver` (default: false), will block takeover of any Shrimp by players
+* `Grief_BlockRemoveLastSpawn` (default: true), will block commanders from destroying the last Barracks/Lesser Spawning Cyst
+* `Grief_BlockRemoveLastResearch` (default: true), will block commanders from destroying/selling the last Research structure
+* `Grief_BlockShrimpFPSCommanding` (default: true), will block players from adding Shrimp to their FPS Command group
+* `Grief_BlockHarvesterFPSCommanding` (default: true), will block players from adding Harvesters to their FPS Command group
+* `Grief_BlockQueenFPSCommanding` (default: false), will block players from adding the Queen to their FPS Command group
+
 
 > [!TIP]  
 > Alien's nodes are relatively cheap and intentionally destroying them can be a valid tactic to hide portions of the Alien's network. As such, keeping the `Grief_IgnoreFriendlyNodesDestroyed` preference enabled is encouraged.
