@@ -228,17 +228,6 @@ $\lceil \frac{\text{Number of Players on Server}}{\text{Team Divisor Value}} + \
 > [!TIP]
 > As an alternative, if the host would like to enforce a maximum of 2 player difference between teams on either two or three-team variants (regardless of the number of current players on the server), the divisor would be set to the maximum player count (54) and the addend would be set to 1. The [balance plot to enforce max 2-player differences](https://www.wolframalpha.com/input?i=plot%5Bceil%28x%2F54%2B1%29%2C+%7Bx%2C+0%2C+54%7D%5D).
 
-***
-
-## Better Spawns
-This allows the host to change the location of where player's respawn to. Currently each HQ in the game adds 16 spawn points while each Barracks adds only 4 spawn points, and the default spawn methods choose a random spawn point. So, unless there are 4 Barracks for each HQ then players are more likely spawned at an HQ location. This provides the host options to change the behavior and favor a Barracks location as the initial spawn.
-
-#### Preferences
-* `BetterSpawns_Humans_SetReselectSpawns` (default: true), is triggered whenever a Human player uses 'T' to respawn, and (if enabled) this will find a random barracks
-* `BetterSpawns_Humans_SetInitialSpawns` (default: true), is triggered whenever a Human player respawns, and (if enabled) this will find the closest barracks to where they died
-* `BetterSpawns_Aliens_SetReselectSpawns` (default: true), is triggered whenever an Alien player uses 'T' to respawn, and (if enabled) this will find a random Lesser Spawn
-* `BetterSpawns_Aliens_SetInitialSpawns` (default: true), is triggered whenever an Alien player respawns, and (if enabled) this doesn't do anything yet. eventually I want to make a smarter algo to find Lesser Spawns closer to Greater+ Spawns so Alien players can get back into the fight quicker
-
 ## Build Limits
 Allows servers to specify fine-grained limitations on the number of structures a team can build.
 
@@ -383,6 +372,20 @@ Provides a simple couple mod admin commands as an alternative to the in-game adm
 
 #### Admin Commands
 * `!endround` or `!endgame` will immediately force the round to end
+
+***
+
+## Friendly Fire Limits
+Configurable options for hosts to adjust percentages of friendly fire.
+
+#### Preferences
+* `FriendlyFire_Unit_ATKs_Unit_DamageRatio` (default: 0.5) allows the given percentage of non-explosive damage to reach friendly units
+* `FriendlyFire_Unit_ATKs_Unit_DamageRatio_Explosion` (default: 0.875) allows the given percentage of explosive damage to reach friendly units
+* `FriendlyFire_Unit_ATKs_Structure_DamageRatio` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
+* `FriendlyFire_Unit_ATKs_Structure_DamageRatio_Explosion` (default: 0.625) allows the given percentage of explosive damage to reach friendly structures
+* `FriendlyFire_Structue_ATKs_Unit_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly units
+* `FriendlyFire_Structue_ATKs_Structure_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly structures
+* `FriendlyFire_Passthrough_Harvester_Damage` (default: true) allows all damage done to a Harvester to ignore any of the friendly fire limitations
 
 ***
 
@@ -670,17 +673,14 @@ This was the very first Silica server-side C# mod. This mod chose a pre-defined 
 
 ***
 
-## Friendly Fire Limits
-Configurable options for hosts to adjust percentages of friendly fire.
+## Better Spawns
+This allows the host to change the location of where player's respawn to. Currently each HQ in the game adds 16 spawn points while each Barracks adds only 4 spawn points, and the default spawn methods choose a random spawn point. So, unless there are 4 Barracks for each HQ then players are more likely spawned at an HQ location. This provides the host options to change the behavior and favor a Barracks location as the initial spawn.
 
 #### Preferences
-* `FriendlyFire_Unit_ATKs_Unit_DamageRatio` (default: 0.5) allows the given percentage of non-explosive damage to reach friendly units
-* `FriendlyFire_Unit_ATKs_Unit_DamageRatio_Explosion` (default: 0.875) allows the given percentage of explosive damage to reach friendly units
-* `FriendlyFire_Unit_ATKs_Structure_DamageRatio` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
-* `FriendlyFire_Unit_ATKs_Structure_DamageRatio_Explosion` (default: 0.625) allows the given percentage of explosive damage to reach friendly structures
-* `FriendlyFire_Structue_ATKs_Unit_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly units
-* `FriendlyFire_Structue_ATKs_Structure_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly structures
-* `FriendlyFire_Passthrough_Harvester_Damage` (default: true) allows all damage done to a Harvester to ignore any of the friendly fire limitations
+* `BetterSpawns_Humans_SetReselectSpawns` (default: true), is triggered whenever a Human player uses 'T' to respawn, and (if enabled) this will find a random barracks
+* `BetterSpawns_Humans_SetInitialSpawns` (default: true), is triggered whenever a Human player respawns, and (if enabled) this will find the closest barracks to where they died
+* `BetterSpawns_Aliens_SetReselectSpawns` (default: true), is triggered whenever an Alien player uses 'T' to respawn, and (if enabled) this will find a random Lesser Spawn
+* `BetterSpawns_Aliens_SetInitialSpawns` (default: true), is triggered whenever an Alien player respawns, and (if enabled) this doesn't do anything yet. eventually I want to make a smarter algo to find Lesser Spawns closer to Greater+ Spawns so Alien players can get back into the fight quicker
 
 ***
 
