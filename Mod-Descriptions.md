@@ -318,23 +318,6 @@ The file format is a JSON file and each ban captures the Steam ID, name, time, a
 
 ***
 
-## Default Spawn Units
-This allows the host to override the default spawn units based on the team's current tech tier level.
-
-#### Preferences
-* `DefaultSpawn_Human_TechTier_0` (default: "Soldier_Scout")
-* `DefaultSpawn_Human_TechTier_I` (default: "Soldier_Rifleman")
-* `DefaultSpawn_Human_TechTier_II` (default: "Soldier_Rifleman")
-* `DefaultSpawn_Human_TechTier_III` (default: "Soldier_Rifleman")
-* `DefaultSpawn_Human_TechTier_IV` (default: "Soldier_Commando")
-* `DefaultSpawn_Alien_TechTier_0` (default: "Crab")
-* `DefaultSpawn_Alien_TechTier_I` (default: "Crab_Horned")
-* `DefaultSpawn_Alien_TechTier_II` (default: "Wasp")
-* `DefaultSpawn_Alien_TechTier_III` (default: "Wasp")
-* `DefaultSpawn_Alien_TechTier_IV` (default: "Wasp")
-
-***
-
 ## [Discord Status](https://github.com/data-bomb/MelonLoader_SilicaDiscordRP)
 A plugin that provides Discord Rich Presence Status for the server.
 
@@ -681,6 +664,24 @@ This allows the host to change the location of where player's respawn to. Curren
 * `BetterSpawns_Humans_SetInitialSpawns` (default: true), is triggered whenever a Human player respawns, and (if enabled) this will find the closest barracks to where they died
 * `BetterSpawns_Aliens_SetReselectSpawns` (default: true), is triggered whenever an Alien player uses 'T' to respawn, and (if enabled) this will find a random Lesser Spawn
 * `BetterSpawns_Aliens_SetInitialSpawns` (default: true), is triggered whenever an Alien player respawns, and (if enabled) this doesn't do anything yet. eventually I want to make a smarter algo to find Lesser Spawns closer to Greater+ Spawns so Alien players can get back into the fight quicker
+
+***
+
+## Default Spawn Units
+This allows the host to override the default spawn units based on the team's current tech tier level.
+
+#### Preferences
+* `DefaultSpawn_Human_TechTier_0` (default: "Soldier_Scout")
+* `DefaultSpawn_Human_TechTier_I` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_II` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_III` (default: "Soldier_Rifleman")
+* `DefaultSpawn_Human_TechTier_IV` (default: "Soldier_Commando")
+* `DefaultSpawn_Alien_TechTier_0` (default: "Crab")
+* `DefaultSpawn_Alien_TechTier_I` (default: "Crab_Horned")
+* `DefaultSpawn_Alien_TechTier_II` (default: "Wasp")
+* `DefaultSpawn_Alien_TechTier_III` (default: "Wasp")
+* `DefaultSpawn_Alien_TechTier_IV` (default: "Wasp")
+
 
 ***
 
