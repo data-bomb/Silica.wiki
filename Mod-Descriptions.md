@@ -335,7 +335,7 @@ Drops "loot" crates at random map coordinates at the start of each round. When a
 
 #### Preferences
 * `EarlyEncounter_CratesPerTeam` (default: 8) will randomly drop this many crates on the map each round for each active team
-* `EarlyEncounter_TeamResourceEventChance` (default: 100) will control the probability of getting the Team Resource Event (rewards 300 resources to the team)
+* `EarlyEncounter_TeamResourceEventChance` (default: 100) will control the probability of getting the Team Resource Event (rewards 250 resources plus a bonus of 250 resources for each tech tier achieved (maximum reward of 2250))
 * `EarlyEncounter_FriendlyUnitEventChance` (default: 100) will control the probability of getting the Friendly Unit Event (rewards a friendly starting unit near the crate)
 * `EarlyEncounter_EnemyWormEventChance` (default: 100) will control the probability of getting the Enemey Worm Event (spawns a small worm near the crate)
 * `EarlyEncounter_EnemyUnitEventChance` (default: 100) will control the probability of getting the Enemy Unit Event (spawns two enemy heavy infantry near the crate)
