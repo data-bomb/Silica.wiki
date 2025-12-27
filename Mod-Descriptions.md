@@ -668,10 +668,12 @@ This was the very first Silica server-side C# mod. This mod chose a pre-defined 
 Configurable options for hosts to adjust percentages of friendly fire.
 
 #### Preferences
-* `FriendlyFire_UnitAttacked_DamageMultiplier` (default: 0.75) allows the given percentage of non-explosive damage to reach friendly units
-* `FriendlyFire_UnitAttacked_DamageMultiplier_Exp` (default: 0.85) allows the given percentage of explosive damage to reach friendly units
-* `FriendlyFire_StructureAttacked_DamageMultiplier_NonExp` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
-* `FriendlyFire_StructureAttacked_DamageMultiplier_Exp` (default: 0.65) allows the given percentage of explosive damage to reach friendly structures
+* `FriendlyFire_Unit_ATKs_Unit_DamageRatio` (default: 0.5) allows the given percentage of non-explosive damage to reach friendly units
+* `FriendlyFire_Unit_ATKs_Unit_DamageRatio_Explosion` (default: 0.875) allows the given percentage of explosive damage to reach friendly units
+* `FriendlyFire_Unit_ATKs_Structure_DamageRatio` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
+* `FriendlyFire_Unit_ATKs_Structure_DamageRatio_Explosion` (default: 0.625) allows the given percentage of explosive damage to reach friendly structures
+* `FriendlyFire_Structue_ATKs_Unit_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly units
+* `FriendlyFire_Structue_ATKs_Structure_DamageRatio` (default: 0.25) allows the given percentage of structure damage to reach friendly structures
 * `FriendlyFire_Passthrough_Harvester_Damage` (default: true) allows all damage done to a Harvester to ignore any of the friendly fire limitations
 
 ***
