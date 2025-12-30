@@ -536,6 +536,7 @@ Provides several knobs for hosts to dial in for balance related to the resources
 * `Resources_Refund_TopRate` (default: 0.875) The percentage of the structure cost to refund if the structure is ~97%+ of its max HP.
 * `Resources_Refund_Midline_PenaltyPct` (default: 0.125) The percentage penalty structures who are moderately damaged will incur before calculating the refund amount.
 * `Resources_Refund_Junk_PenaltyPct` (default: 0.1875) The percentage penalty structures who are significantly damaged will incur before calculating the refund amount.
+* `Resources_Refund_Disfunctional_PenaltyPct` (default: 0.5) The percentage penalty structures which are actively decaying will incur (this penalty is applied after one of the health-based rates are used).
 * `Resources_Refund_MinimumRefundAmount` (default: 100) If a refund value would fall below this amount then the refund is changed to 0. (This avoids nuisance refunds for selling Nodes.)
 
 > [!TIP]
