@@ -339,7 +339,7 @@ Drops "loot" crates at random map coordinates at the start of each round. When a
 * `EarlyEncounter_FriendlyUnitEventChance` (default: 100) will control the probability of getting the Friendly Unit Event (rewards a friendly starting unit near the crate)
 * `EarlyEncounter_EnemyWormEventChance` (default: 100) will control the probability of getting the Enemey Worm Event (spawns a small worm near the crate)
 * `EarlyEncounter_EnemyUnitEventChance` (default: 100) will control the probability of getting the Enemy Unit Event (spawns two enemy heavy infantry near the crate)
-* `EarlyEncounters_RetroHatchbackEventChance` (default: 35) will control the probability of getting the Retro Hatchback Car Event (rewards a black retro hatchback vehicle near the crate)
+* `EarlyEncounters_SpecialSpawnEventChance` (default: 35) will control the probability of getting the Retro Hatchback Car Event (rewards a black retro hatchback vehicle near the crate) for humans or 2 controllable Worms for aliens
 * `EarlyEncounters_FriendlySwarmChance` (default: 35) will control the probability of getting the Friendly Swarm Event (rewards 4 friendly units (Horned Crabs for Alien and Snipers for Humans)
 
 ***
