@@ -312,6 +312,10 @@ The file format is a JSON file and each ban captures the Steam ID, name, time, a
 #### Preferences
 * `BlockRoundStartUntilCommandersApplied` (default: true), if enabled, will reset the game start countdown timer to 25 seconds until all teams that have players on them have someone willing to step up to be the commander
 * `CmdrMgr_CommanderResponses_TeamOnly` (default: false), if enabled, will only send chat messages about who has applied for commander to teammates rather than the whole server
+* `CmdrMgr_Mutiny_Vote_PercentNeeded` (default: 0.54), will set the number of teammates needed to successfully mutiny against the current commander
+* `CmdrMgr_SuppressChatSpam_RoundStart` (default: true), will suppress the server chat messages for when the round starts
+* `CmdrMgr_SuppressChatSpam_AICountdown` (default: false), will suppress the server chat message countdowns for AI takeover for a commander
+* `CmdrMgr_SuppressChatSpam_CommanderChanges` is ignored and will always be true. This suppresses the server chat messages for when a change in commander occurs
 
 > [!WARNING]  
 > Many players will not be on a team yet, so if `CmdrMgr_CommanderResponses_TeamOnly` is enabled then many people may never see who has applied for commander even for their own team.
