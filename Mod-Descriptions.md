@@ -368,6 +368,7 @@ Provides a simple couple mod admin commands as an alternative to the in-game adm
 Configurable options for hosts to adjust percentages of friendly fire.
 
 #### Preferences
+* `FriendlyFire_Allow_Damage_Below_Cutoff` (default: 5.0) any damage below this value and it will be permitted without adjusting the value. (This is necessary because damage done is based on target health rather than raw damage capability.)
 * `FriendlyFire_Unit_ATKs_Unit_DamageRatio` (default: 0.5) allows the given percentage of non-explosive damage to reach friendly units
 * `FriendlyFire_Unit_ATKs_Unit_DamageRatio_Explosion` (default: 0.875) allows the given percentage of explosive damage to reach friendly units
 * `FriendlyFire_Unit_ATKs_Structure_DamageRatio` (default: 0.0) allows the given percentage of non-explosive damage to reach friendly structures
