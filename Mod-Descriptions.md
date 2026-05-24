@@ -237,6 +237,7 @@ Allows servers to specify fine-grained limitations on the number of structures a
 * `BuildLimits_Aliens_Bases` (default: -1), specifies the maximum number of bases (Nest) each alien team can build. (-1 = unlimitted)
 * `BuildLimits_Humans_Turrets` (default: 15), specifies the maximum number of defensive structures (Turrets, Radar Stations) each human team can build. (-1 = unlimitted)
 * `BuildLimits_Aliens_Turrets` (default: 25), specifies the maximum number of defensive structures (Spires) each alien team can build. (-1 = unlimitted)
+* `BuildLimits_Humans_RadarStations` (default -1), specifies the maximum number of radar stations each human team can build (-1 = unlimitted)
 * `BuildLimits_Humans_Research` (default -1), specifies the maximum number of research structures (Research Facility) each human team can build. (-1 = unlimitted)
 * `BuildLimits_Aliens_Research` (default -1), specifies the maximum number of research structures (Quantum Cortex) each alien team can build. (-1 = unlimitted)
 * `BuildLimits_Nodes` (default: -1), specifies the maximum number of Nodes the Alien team can build. (-1 = unlimitted)
